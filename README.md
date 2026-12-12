@@ -76,7 +76,6 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `Eaglercraft 1.5.2 SP2 (Archive).html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/stable-download/Offline_Download_Version.html) |
 
 ### From [Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled](https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled)
 

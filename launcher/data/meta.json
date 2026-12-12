@@ -287,7 +287,10 @@
    "kind": "release",
    "base": "1.5.2",
    "rt": "js",
-   "note": "Final 1.5.2 release"
+   "note": "Final 1.5.2 release",
+   "aka": [
+    "Eaglercraft 1.5.2 SP2"
+   ]
   },
   "Eaglercraft 26.2 Modded.html": {
    "title": "Eaglercraft 26.2 Modded",
@@ -921,13 +924,6 @@
    "aka": [
     "EaglercraftX 1.8 en US"
    ]
-  },
-  "Eaglercraft 1.5.2 SP2 (Archive).html": {
-   "title": "Eaglercraft 1.5.2 SP2",
-   "kind": "release",
-   "base": "1.5.2",
-   "rt": "js",
-   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/stable-download/Offline_Download_Version.html"
   },
   "EaglerReborn beta1.2 1.8 en US.html": {
    "title": "EaglerReborn beta1.2 1.8 en US",

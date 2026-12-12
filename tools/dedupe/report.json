@@ -13,13 +13,35 @@
    "reason": "exact copy (same bytes)",
    "size": 20322509,
    "date": "2026-12-12"
+  },
+  {
+   "file": "Eaglercraft 1.5.2 SP2 (Archive).html",
+   "keptAs": "Eaglercraft 1.5.2 sp2.01.html",
+   "reason": "same build apart from whitespace and line endings",
+   "size": 23535846,
+   "date": "2026-12-12"
   }
  ],
  "lookalikes": [
   {
+   "a": "Pi Client (nyasys).html",
+   "b": "Pi Client.html",
+   "similarity": 0.9987
+  },
+  {
+   "a": "Kerosene Client 1.5.2 (x8rr).html",
+   "b": "Kerosene Client.html",
+   "similarity": 0.9983
+  },
+  {
    "a": "v1.0.7 WASM 1.html",
    "b": "v1.0.7 JS 1.html",
    "similarity": 0.9978
+  },
+  {
+   "a": "flameclient 3.7.html",
+   "b": "Resent Client 5.0.html",
+   "similarity": 0.9953
   },
   {
    "a": "DragonX Outspect.html",
