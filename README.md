@@ -2,6 +2,44 @@
 
 A collection of single-file, offline Eaglercraft builds and clients. Download any `.html` file and open it in a recent Chrome, Edge or Firefox; no server or other files are needed. WASM builds need a browser with WebAssembly GC support.
 
+## Aerospace Launcher
+
+`launcher/` is a web launcher for everything in this repository, published to GitHub Pages by `.github/workflows/pages.yml`:
+
+- **Hangar**: every build, sorted by "altitude" (Classic and Beta on the launch pad, 26.x in orbit), with search, filters, favourites and a manifest view. Each build streams from the repository when you launch it. **Stow offline** keeps a copy in the browser so it starts without a connection.
+- **Servers**: a list of public Eaglercraft servers, pinged live from your browser (MOTD, icon, players, latency). **Join** starts a matching build and connects it to the server. You can add your own servers too.
+- **Shaders**: the builds with PBR shaders built in, plus shader and PBR packs, to download or launch.
+- **Cargo**: resource packs, skins (with a preview) and worlds from `extras/`.
+- **Flight log**: recent launches, favourites, stowed builds and storage use.
+- The **Aerospace vs Quasoria Client** war card, and a physically based view of Earth from orbit drawn on the GPU (with a lighter 2D sky for machines without hardware acceleration).
+
+Pages holds only the launcher: the builds are several GB, far over the 1 GB Pages limit. At deploy, `tools/build-catalog.mjs` lists the builds at that commit into `launcher/data/catalog.json`, and the launcher fetches each one from `raw.githubusercontent.com` at that commit. Details for each build (title, base version, kind) are in `launcher/data/meta.json`; the server list is `launcher/data/servers.json`.
+
+**Setup:** Settings → Pages → Build and deployment → Source: **GitHub Actions**. The next push to `main` (or running "Deploy launcher to Pages" by hand) publishes it.
+
+**Local preview:** `node tools/build-catalog.mjs --local`, then serve `launcher/` with any static server (for example `python3 -m http.server -d launcher`).
+
+## One-time import of community archives
+
+`.github/workflows/import-sources.yml` ("Import community sources" in the Actions tab) brings in builds and extras from the archives listed in `tools/import/sources.json`:
+
+| Source | |
+| --- | --- |
+| [sillysausage892/eaglercraft-version-list](https://github.com/sillysausage892/eaglercraft-version-list) | builds |
+| [Eaglercraft-Archive](https://github.com/Eaglercraft-Archive) (every repository in the organization) | builds, packs |
+| [Eaglercraft-Archive/Eaglercraft-PBR-shaders](https://github.com/Eaglercraft-Archive/Eaglercraft-PBR-shaders) | shader builds and packs |
+| [eaglercraftx1-8/eaglercraftx1-8.github.io](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io) | builds |
+| [nyasys/EaglerCraft-Website](https://github.com/nyasys/EaglerCraft-Website) | builds |
+| [x8rr/Eaglercraft-Extras](https://github.com/x8rr/Eaglercraft-Extras) | packs, skins, worlds |
+| [mrjo3000/--Eaglercraft-Clients---](https://github.com/mrjo3000/--Eaglercraft-Clients---) | clients |
+| [dustinhale14-max/Eaglercraft-Clients-by-Dustin-Hale](https://github.com/dustinhale14-max/Eaglercraft-Clients-by-Dustin-Hale) | clients |
+| [chiikabu/webcraft](https://github.com/chiikabu/webcraft) | builds |
+
+It follows the same rules as the rest of the repository. It takes only self-contained single-file builds (from files, zips and release assets). It skips anything already here (same git blob) or nearly identical (size within 0.1% and the same title or version). It keeps every file under GitHub's 100 MB limit, and it records where each file came from in `launcher/data/meta.json` and `launcher/data/extras.json`. It pushes to an `import/community-sources-N` branch in batches under 1 GB, then opens a pull request into `main` for review. Tick **dry run** first to see the list without committing anything. After the import is merged, `tools/import/imported.json` stops it from running again unless **force** is ticked.
+
+<!-- imports:start -->
+<!-- imports:end -->
+
 ## Sources of the files added in the December 2026 update
 
 Every file below is self-contained: it has no references to local `.js`, `.epk` or `.wasm` files. None is an exact or near copy of a file that was already in the repository.

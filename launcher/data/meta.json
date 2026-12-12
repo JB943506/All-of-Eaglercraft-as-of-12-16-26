@@ -1,0 +1,871 @@
+{
+ "_about": "Hand-written details for each build in the repository root, keyed by file name. tools/build-catalog.mjs merges this with the file list from git; files missing here get details guessed from their name. kind: release | client | modpack | oddity. rt: js | wasm. source: where an imported file came from.",
+ "builds": {
+  "1.21.11 17 WASM.html": {
+   "title": "Eaglercraft 1.21.11 (build 17)",
+   "kind": "release",
+   "base": "1.21.11",
+   "rt": "wasm"
+  },
+  "3TERN4L Client V2.1.html": {
+   "title": "3TERN4L Client v2.1",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "ActX WASM v1.8.0.html": {
+   "title": "ActX Client 1.8.0",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Aerospace Client 26.3.html": {
+   "title": "Aerospace Client",
+   "kind": "client",
+   "base": "26.3",
+   "rt": "wasm",
+   "note": "The fork: rockets and five new worlds, on 26.3"
+  },
+  "Alpha 1.0.1 01 JS.html": {
+   "title": "Beta 1.1_02 (filed as Alpha 1.0.1)",
+   "kind": "release",
+   "base": "b1.1",
+   "rt": "js",
+   "note": "The file says Beta 1.1_02 inside"
+  },
+  "ArchMC Eaglercraft 26.2.html": {
+   "title": "ArchMC Edition 26.2",
+   "kind": "client",
+   "base": "26.2",
+   "rt": "wasm"
+  },
+  "ArchMC Eaglercraft 26.3.html": {
+   "title": "ArchMC Edition 26.3",
+   "kind": "client",
+   "base": "26.3",
+   "rt": "wasm"
+  },
+  "Archimedes Client.html": {
+   "title": "Archimedes Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Astra 1.12.html": {
+   "title": "Astra Client 1.12",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Astra 1.8 New.html": {
+   "title": "Astra Client 1.8 (new)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Astra 1.8.html": {
+   "title": "Astra Client 1.8",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Astra JS.html": {
+   "title": "Astra Client 1.8 JS",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Astra WASM.html": {
+   "title": "Astra Client 1.8 WASM",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "AuraClientBeta.html": {
+   "title": "Aura Client beta",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "AutoClient.html": {
+   "title": "Auto Client",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Best Hacked Minecraft No AI.html": {
+   "title": "Best Hacked Client",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Camo Client.html": {
+   "title": "Camo Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "CoderCraft.html": {
+   "title": "CoderCraft",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Crystal Client 1.12 JS.html": {
+   "title": "Crystal Client 1.12 JS",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Crystal Client 1.12 WASM.html": {
+   "title": "Crystal Client 1.12 WASM",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "DeathClient 1.4.1 1.8 Intl.html": {
+   "title": "Death Client 1.4.1",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "DeathClient 1.4.1 1.8 WASM.html": {
+   "title": "Death Client 1.4.1 WASM",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "DragonX Client.html": {
+   "title": "DragonX Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "DragonX Intl V6.html": {
+   "title": "DragonX v6",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "DragonX Outspect.html": {
+   "title": "DragonX Outspect (v2)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "DragonX V4.html": {
+   "title": "DragonX v4",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EB Client Nextgen CU7.html": {
+   "title": "EB Client NextGen CU7",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "EVILcraft 1.21.11.html": {
+   "title": "EVILcraft 1.21.11",
+   "kind": "oddity",
+   "base": "1.21.11",
+   "rt": "wasm"
+  },
+  "Eagler Modpack 1.12.2 New.html": {
+   "title": "EaglerCreate 1.12.2 (new)",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "EaglerCreate fast WASM.html": {
+   "title": "EaglerCreate 1.12.2 fast",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "EaglerForge v1 1.8 EN.html": {
+   "title": "EaglerForge v1 (English)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "note": "Mod loader for 1.8"
+  },
+  "EaglerForge v1 1.8 Intl.html": {
+   "title": "EaglerForge v1 (International)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "note": "Mod loader for 1.8"
+  },
+  "EaglerLite v1.7.2.html": {
+   "title": "EaglerLite Launcher v1.7.2",
+   "kind": "oddity",
+   "base": "launcher",
+   "rt": "js",
+   "note": "A tiny launcher page, not a game"
+  },
+  "Eaglercraft 1.11.2.html": {
+   "title": "Eaglercraft 1.11.2",
+   "kind": "release",
+   "base": "1.11.2",
+   "rt": "js"
+  },
+  "Eaglercraft 1.12 EN.html": {
+   "title": "Eaglercraft 1.12.2 (English)",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft 1.12 Intl.html": {
+   "title": "Eaglercraft 1.12.2 (International)",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft 1.12.2 WASM.html": {
+   "title": "Eaglercraft 1.12.2 WASM",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.13.2 EN.html": {
+   "title": "Eaglercraft 1.13.2",
+   "kind": "release",
+   "base": "1.13",
+   "rt": "js"
+  },
+  "Eaglercraft 1.14 Aether.html": {
+   "title": "Eaglercraft 1.14.4 Aether",
+   "kind": "modpack",
+   "base": "1.14.4",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.14.4 WASM.html": {
+   "title": "Eaglercraft 1.14.4",
+   "kind": "release",
+   "base": "1.14.4",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.15.2 JS EN.html": {
+   "title": "Eaglercraft 1.15.2 JS",
+   "kind": "release",
+   "base": "1.15.2",
+   "rt": "js"
+  },
+  "Eaglercraft 1.15.2 WASM.html": {
+   "title": "Eaglercraft 1.15.2 WASM",
+   "kind": "release",
+   "base": "1.15.2",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.16 u3.html": {
+   "title": "Eaglercraft 1.16.5 u3",
+   "kind": "release",
+   "base": "1.16.5",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.17.html": {
+   "title": "Eaglercraft 1.17",
+   "kind": "release",
+   "base": "1.17",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.3.2.html": {
+   "title": "Eaglercraft 1.3.2",
+   "kind": "release",
+   "base": "1.3.2",
+   "rt": "js"
+  },
+  "Eaglercraft 1.4.7.html": {
+   "title": "Eaglercraft 1.4.7",
+   "kind": "release",
+   "base": "1.4.7",
+   "rt": "wasm"
+  },
+  "Eaglercraft 1.5.2 Legacy.html": {
+   "title": "Eaglercraft 1.5.2 (legacy)",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Eaglercraft 1.5.2 sp2.01.html": {
+   "title": "Eaglercraft 1.5.2 sp2.01",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "js",
+   "note": "Final 1.5.2 release"
+  },
+  "Eaglercraft 26.2 Modded.html": {
+   "title": "Eaglercraft 26.2 Modded",
+   "kind": "modpack",
+   "base": "26.2",
+   "rt": "wasm"
+  },
+  "Eaglercraft 26.2 Official 2026-11.html": {
+   "title": "Eaglercraft 26.2 (official, Nov 2026)",
+   "kind": "release",
+   "base": "26.2",
+   "rt": "wasm"
+  },
+  "Eaglercraft 26.2 u2.html": {
+   "title": "Eaglercraft 26.2 u2",
+   "kind": "release",
+   "base": "26.2",
+   "rt": "wasm"
+  },
+  "Eaglercraft 26.3.html": {
+   "title": "Quasoria Client · Eaglercraft 26.3",
+   "kind": "release",
+   "base": "26.3",
+   "rt": "wasm",
+   "note": "The original 26.3 the Aerospace fork came from"
+  },
+  "Eaglercraft Custom 1.12.2 Beta.html": {
+   "title": "Eaglercraft Custom 1.12 beta",
+   "kind": "oddity",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Explore.html": {
+   "title": "Eagler Modpack: Explore",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft IR 1.12.2 WASM.html": {
+   "title": "Eaglercraft IR 1.12.2 WASM",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft IR 1.12.2.html": {
+   "title": "Eaglercraft IR 1.12.2",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft IR 1.2.5.html": {
+   "title": "Eaglercraft IR 1.2.5",
+   "kind": "release",
+   "base": "1.2.5",
+   "rt": "js"
+  },
+  "Eaglercraft IR 1.5.2.html": {
+   "title": "Eaglercraft IR 1.5.2",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Eaglercraft IR 1.6.4.html": {
+   "title": "Eaglercraft IR 1.6.4",
+   "kind": "release",
+   "base": "1.6.4",
+   "rt": "js"
+  },
+  "Eaglercraft IR 1.8.8 WASM.html": {
+   "title": "Eaglercraft IR 1.8.8 WASM",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Eaglercraft IR 1.8.8.html": {
+   "title": "Eaglercraft IR 1.8.8",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Eaglercraft IR PixelClient 1.8.8 WASM.html": {
+   "title": "Pixel Client 1.8.8 (IR)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Eaglercraft IR Winston Horror.html": {
+   "title": "Winston Horror (IR)",
+   "kind": "oddity",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Eaglercraft IR a1.2.6.html": {
+   "title": "Eaglercraft IR Alpha 1.2.6",
+   "kind": "release",
+   "base": "a1.2.6",
+   "rt": "js"
+  },
+  "Eaglercraft IR b1.1.html": {
+   "title": "Eaglercraft IR Beta 1.1",
+   "kind": "release",
+   "base": "b1.1",
+   "rt": "js"
+  },
+  "Eaglercraft IR b1.3.html": {
+   "title": "Eaglercraft IR Beta 1.3",
+   "kind": "release",
+   "base": "b1.3",
+   "rt": "js"
+  },
+  "Eaglercraft IR b1.7.3.html": {
+   "title": "Eaglercraft IR Beta 1.7.3",
+   "kind": "release",
+   "base": "b1.7.3",
+   "rt": "js"
+  },
+  "Eaglercraft IR c0.30 WASM.html": {
+   "title": "Eaglercraft IR Classic 0.30",
+   "kind": "release",
+   "base": "c0.30",
+   "rt": "js"
+  },
+  "Eaglercraft Indev.html": {
+   "title": "Eaglercraft Indev",
+   "kind": "release",
+   "base": "indev",
+   "rt": "js"
+  },
+  "Eaglercraft Lite.html": {
+   "title": "Eagler Modpack: Lite",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Magic.html": {
+   "title": "Eagler Modpack: Magic",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Skyfactory.html": {
+   "title": "Eagler Modpack: SkyFactory",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Tech.html": {
+   "title": "Eagler Modpack: Tech",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Ultimate.html": {
+   "title": "Eagler Modpack: Ultimate",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft Vanilla.html": {
+   "title": "Eagler Modpack: Vanilla",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "Eaglercraft WASM JSPI Explore.html": {
+   "title": "Eagler Modpack: Explore WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Lite.html": {
+   "title": "Eagler Modpack: Lite WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Magic.html": {
+   "title": "Eagler Modpack: Magic WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Skyfactory.html": {
+   "title": "Eagler Modpack: SkyFactory WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Tech.html": {
+   "title": "Eagler Modpack: Tech WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Ultimate.html": {
+   "title": "Eagler Modpack: Ultimate WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft WASM JSPI Vanilla.html": {
+   "title": "Eagler Modpack: Vanilla WASM",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Eaglercraft Weird Chest Thing.html": {
+   "title": "The Weird Chest Thing",
+   "kind": "oddity",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.10.2.html": {
+   "title": "EaglercraftX 1.10.2",
+   "kind": "release",
+   "base": "1.10.2",
+   "rt": "js"
+  },
+  "EaglercraftX 1.12 WASM Official 2026-11.html": {
+   "title": "EaglercraftX 1.12 WASM (official, Nov 2026)",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "EaglercraftX 1.13 WASM.html": {
+   "title": "EaglercraftX 1.13",
+   "kind": "release",
+   "base": "1.13",
+   "rt": "wasm"
+  },
+  "EaglercraftX 1.20.6 WASM.html": {
+   "title": "EaglercraftX 1.20.6",
+   "kind": "release",
+   "base": "1.20.6",
+   "rt": "wasm"
+  },
+  "EaglercraftX 1.7.10 EN.html": {
+   "title": "EaglercraftX 1.7.10",
+   "kind": "release",
+   "base": "1.7.10",
+   "rt": "js"
+  },
+  "EaglercraftX 1.7.10 WASM.html": {
+   "title": "EaglercraftX 1.7.10 WASM",
+   "kind": "release",
+   "base": "1.7.10",
+   "rt": "wasm"
+  },
+  "EaglercraftX 1.8 EN (2).html": {
+   "title": "Eagler Reborn (English)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 EN copy.html": {
+   "title": "EaglercraftX 1.8 (English, alt)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 EN.html": {
+   "title": "DragonX 1.8 (English)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 Intl (2).html": {
+   "title": "Eagler Reborn (International)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 Intl.html": {
+   "title": "DragonX 1.8 (International)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 Official 2026-11.html": {
+   "title": "EaglercraftX 1.8 (official, Nov 2026)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "EaglercraftX 1.8 WASM.html": {
+   "title": "EaglercraftX 1.8 WASM",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "EaglercraftX 194.html": {
+   "title": "EaglercraftL 1.9.4",
+   "kind": "release",
+   "base": "1.9.4",
+   "rt": "js"
+  },
+  "EaglercraftZ 1.20 u4 Beta Intl.html": {
+   "title": "EaglercraftZ 1.20 u4 beta",
+   "kind": "release",
+   "base": "1.20",
+   "rt": "js"
+  },
+  "EaglercraftZ 1.20u3 Intl.html": {
+   "title": "EaglercraftZ 1.20 u3",
+   "kind": "release",
+   "base": "1.20",
+   "rt": "js"
+  },
+  "EaglercraftZ 1.20u3 WASM.html": {
+   "title": "EaglercraftZ 1.20 u3 WASM",
+   "kind": "release",
+   "base": "1.20",
+   "rt": "wasm"
+  },
+  "EaglyMC u6 JS.html": {
+   "title": "EaglyMC 1.20 u6 JS",
+   "kind": "client",
+   "base": "1.20",
+   "rt": "js"
+  },
+  "EaglyMC u6 WASM.html": {
+   "title": "EaglyMC u6 WASM",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Eclipse WASM.html": {
+   "title": "Eclipse Client 1.19 WASM",
+   "kind": "client",
+   "base": "1.19",
+   "rt": "wasm"
+  },
+  "EclipseClient 1.19 JS.html": {
+   "title": "Eclipse Client 1.19 JS",
+   "kind": "client",
+   "base": "1.19",
+   "rt": "js"
+  },
+  "EntropyX 1.8 WASM.html": {
+   "title": "EntropyX 1.8 WASM",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "EntropyX 1.8.html": {
+   "title": "EntropyX 1.8",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "ForestX Client.html": {
+   "title": "ForestX Client",
+   "kind": "client",
+   "base": "26.3",
+   "rt": "wasm"
+  },
+  "GX Client.html": {
+   "title": "GX Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Immersive Engineering 1.12 New.html": {
+   "title": "Immersive Engineering 1.12",
+   "kind": "modpack",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "JEI Biomes O Plenty 1.8.8.html": {
+   "title": "JEI + Biomes O' Plenty 1.8.8",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Justin Client.html": {
+   "title": "Justin Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Kerosene Client.html": {
+   "title": "Kerosene Client",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Lambda Client.html": {
+   "title": "Lambda Client (EaglercraftL 0.7.0)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "LiquidBounce.html": {
+   "title": "LiquidBounce NextGen 1.8",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Mega Client.html": {
+   "title": "Mega Client",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "NX Eaglercraft Mobile 1.21.11 WASM.html": {
+   "title": "NX Mobile 1.21.11",
+   "kind": "client",
+   "base": "1.21.11",
+   "rt": "wasm",
+   "note": "Touch controls for phones and tablets"
+  },
+  "Nit Client.html": {
+   "title": "Nit Client",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Nova Client.html": {
+   "title": "N0VA Client",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Pi Client.html": {
+   "title": "Pi Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Pixel Client 1.12.2 WASM.html": {
+   "title": "Pixel Client 1.12.2 WASM",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "Pixel Client 1.8.html": {
+   "title": "Pixel Client 1.8",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Precision Client 1.5.2.html": {
+   "title": "Precision Client 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "Prism Client.html": {
+   "title": "Prism Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "RavenA NotAnOrange.html": {
+   "title": "Raven A (notanorange)",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "RavenBS.html": {
+   "title": "RavenBS 1.8",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Reborn Client.html": {
+   "title": "Eagler Reborn Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Resent Client 1.8 JS.html": {
+   "title": "Resent Client 1.8 JS",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Resent Client 1.8 WASM.html": {
+   "title": "Resent Client 1.8 WASM",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Resent Client v5 WASM.html": {
+   "title": "Resent Client v5",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm"
+  },
+  "Shadow Client 4.0.html": {
+   "title": "Shadow Client 4.0",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Solar Client.html": {
+   "title": "Solar Client v3.5",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Starlike Client.html": {
+   "title": "Starlike Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Tuff Client 1.12 WASM.html": {
+   "title": "Tuff Client 1.12",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  },
+  "TungSahur1.21.11.html": {
+   "title": "Tung Sahur 1.21.11",
+   "kind": "oddity",
+   "base": "1.21.11",
+   "rt": "wasm"
+  },
+  "UwU Client.html": {
+   "title": "UwU Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "WispCraft Eaglercraft 26.2 u2.html": {
+   "title": "WispCraft 26.2 u2",
+   "kind": "client",
+   "base": "26.2",
+   "rt": "wasm"
+  },
+  "Wurst Client.html": {
+   "title": "Wurst Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "Zeta Client.html": {
+   "title": "Zeta Client a0.0.1",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "clMinceraft I NotMine V6.html": {
+   "title": "Minceraft: NotMine v6",
+   "kind": "oddity",
+   "base": "classic",
+   "rt": "js"
+  },
+  "demon.html": {
+   "title": "Demon Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js"
+  },
+  "eClient 1 5 2.html": {
+   "title": "eClient 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js"
+  },
+  "v1.0.7 JS 1.html": {
+   "title": "Aero Client 1.12.2 v1.0.7 JS",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "js"
+  },
+  "v1.0.7 WASM 1.html": {
+   "title": "Aero Client 1.12.2 v1.0.7 WASM",
+   "kind": "client",
+   "base": "1.12",
+   "rt": "wasm"
+  }
+ }
+}

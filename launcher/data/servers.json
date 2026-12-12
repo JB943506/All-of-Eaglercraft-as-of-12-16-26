@@ -1,0 +1,497 @@
+{
+ "_about": "Public Eaglercraft servers, gathered in December 2026 from eaglecraftgaming.com, eaglercraft.pro, topeaglerservers.com and x8rr/Eaglercraft-Extras. Versions and modes are what each server or directory says about itself. The launcher pings every server live, so ones that have gone away show as offline. Add a server: append an entry with name and a wss:// address.",
+ "servers": [
+  {
+   "name": "ArchMC",
+   "addr": "wss://arch.mc",
+   "versions": "1.8.8",
+   "tags": [
+    "PvP",
+    "Practice"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "eaglercraft.pro"
+   ]
+  },
+  {
+   "name": "Zentic Network",
+   "addr": "wss://zentic.cc",
+   "versions": "1.8.8",
+   "tags": [
+    "Bedwars",
+    "Duels",
+    "SkyWars",
+    "Crystal FFA"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "eaglercraft.pro",
+    "x8rr"
+   ]
+  },
+  {
+   "name": "MercuryMC",
+   "addr": "wss://mercurymc.net",
+   "versions": "1.8.8",
+   "tags": [
+    "Factions"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "TotalFreedom",
+   "addr": "wss://eagler.totalfreedom.tf",
+   "versions": "1.12.2",
+   "tags": [
+    "Free OP",
+    "Anarchy"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "HeartSMP",
+   "addr": "wss://play.heartsmp.net",
+   "versions": "26.x",
+   "tags": [
+    "Lifesteal",
+    "Creative",
+    "Anarchy"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "eaglercraft.pro"
+   ]
+  },
+  {
+   "name": "GG SMP",
+   "addr": "wss://ggsmp.net",
+   "versions": "1.8, 1.12",
+   "tags": [
+    "Survival",
+    "Economy"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "topeaglerservers.com",
+    "x8rr"
+   ]
+  },
+  {
+   "name": "FKAS Survival",
+   "addr": "wss://fkas.online",
+   "versions": "26.x",
+   "tags": [
+    "Survival"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "Voidsent MC",
+   "addr": "wss://mc.voidsent.net",
+   "versions": "1.8 → 26.x",
+   "tags": [
+    "PvP",
+    "Practice",
+    "Minigames",
+    "Survival"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "eaglercraft.pro",
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "TuffNET",
+   "addr": "wss://tuff.ws",
+   "versions": "1.12.2",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "eaglercraft.pro"
+   ]
+  },
+  {
+   "name": "Pixel Craft",
+   "addr": "wss://pcsmp.net",
+   "versions": "1.8.8",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglercraft.pro"
+   ]
+  },
+  {
+   "name": "ArchyverseV",
+   "addr": "wss://mc.archyverse.org",
+   "versions": "1.8.8 → 26.2",
+   "tags": [
+    "PvP",
+    "Survival",
+    "Lifesteal",
+    "Economy"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "KrypticMC",
+   "addr": "wss://krypticmc.net",
+   "versions": "",
+   "tags": [
+    "PvP",
+    "Bedwars",
+    "SkyWars",
+    "Lifesteal",
+    "Survival"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "Radiant Network",
+   "addr": "wss://mc.radiantnet.club",
+   "versions": "1.8, 1.12",
+   "tags": [
+    "PvP",
+    "Minigames",
+    "Economy"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "Vanilla Network",
+   "addr": "wss://vanillamc.org",
+   "versions": "1.8, 1.21",
+   "tags": [
+    "Factions",
+    "Survival",
+    "Lifesteal"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "StrengthNetwork",
+   "addr": "wss://strengthnetwork.org",
+   "versions": "",
+   "tags": [
+    "PvP",
+    "Survival",
+    "Economy"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "BagelSMP",
+   "addr": "wss://top.bagelsmp.com",
+   "versions": "any",
+   "tags": [
+    "Survival",
+    "Economy"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "SmileySMP",
+   "addr": "wss://smileysmp.joe.dj",
+   "versions": "26.2",
+   "tags": [
+    "Survival",
+    "Economy"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "ShadowflareSMP",
+   "addr": "wss://shadowflare.pages.dev",
+   "versions": "",
+   "tags": [
+    "Survival",
+    "Lifesteal",
+    "PvP"
+   ],
+   "listedBy": [
+    "topeaglerservers.com"
+   ]
+  },
+  {
+   "name": "GalacticPVP",
+   "addr": "wss://galacticpvp.eagler.host",
+   "versions": "",
+   "tags": [
+    "PvP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "Duckcraft PvP",
+   "addr": "wss://pvp.duckcraft.top",
+   "versions": "",
+   "tags": [
+    "PvP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "8b4t",
+   "addr": "wss://8b4t.org",
+   "versions": "",
+   "tags": [
+    "Anarchy"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "A*spixel Network",
+   "addr": "wss://mc.asspixel.net",
+   "versions": "",
+   "tags": [
+    "Minigames"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "x8rr"
+   ]
+  },
+  {
+   "name": "MytheriaMC",
+   "addr": "wss://play.mytheriamc.net",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "Pray SMP",
+   "addr": "wss://play-pray-smp.prayoadmii.qzz.io",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "Ruby Network",
+   "addr": "wss://eagler.ruby-network.net",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "SkeletonMC",
+   "addr": "wss://eagler.skeletonmc.com",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "SkyFrameSMP",
+   "addr": "wss://play.skyframesmp.dev",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "Slop Network",
+   "addr": "wss://slopnetwork.xyz",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "SME MC",
+   "addr": "wss://play.sme-mc.us",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "SparrowSMP",
+   "addr": "wss://sparrowsmp.eagler.host",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "UNSTABLE SMP",
+   "addr": "wss://play.unstable-world.me",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "WanderwoodSMP",
+   "addr": "wss://wanderwoodsmp.com",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "WysternCraft",
+   "addr": "wss://play.wysterncraft.xyz",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com"
+   ]
+  },
+  {
+   "name": "ZythMC",
+   "addr": "wss://mc.zyth.me",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "eaglecraftgaming.com",
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Aeon Network",
+   "addr": "wss://aeon-network.net/1.8",
+   "versions": "1.8",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "LegendSMP",
+   "addr": "wss://legxndsmp.minecraft.pe",
+   "versions": "",
+   "tags": [
+    "SMP"
+   ],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Clever Teaching",
+   "addr": "wss://clever-teaching.com/web/",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Rice Network",
+   "addr": "wss://ricenetwork.neutine.net/",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Craftclue",
+   "addr": "wss://play.craftclue.rocks/",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Creacraft",
+   "addr": "wss://sus.shhnowisnottheti.me/",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Time Legacy",
+   "addr": "wss://ep.rufan.tech/",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "Messcraft",
+   "addr": "wss://x.mess.eu.org",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "x8rr"
+   ]
+  },
+  {
+   "name": "NexoMC",
+   "addr": "wss://nexomc.org",
+   "versions": "",
+   "tags": [],
+   "listedBy": [
+    "web search"
+   ]
+  },
+  {
+   "name": "HorizonMC Anticheat",
+   "addr": "wss://anticheat.horizonmc.online",
+   "versions": "",
+   "tags": [
+    "PvP",
+    "Anticheat test"
+   ],
+   "listedBy": [
+    "web search"
+   ]
+  }
+ ]
+}

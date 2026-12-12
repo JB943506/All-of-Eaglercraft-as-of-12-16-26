@@ -1,0 +1,10 @@
+{
+  "name": "Aerospace Launcher",
+  "short_name": "Aerospace",
+  "description": "Every Eaglercraft build in one launcher.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#010207",
+  "theme_color": "#010207",
+  "icons": [{ "src": "assets/mark.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,15 @@
+{
+  "_about": "Where the one-time import (.github/workflows/import-sources.yml) looks for builds and extras. A repo entry is scanned (file tree and release assets); an org entry is every public repo in that organization. shaders: true marks the builds from that source as shader builds. The target is this repository itself and is never scanned.",
+  "sources": [
+    { "repo": "MilkdromedaStudios/all-of-eaglercraft", "role": "target" },
+    { "repo": "sillysausage892/eaglercraft-version-list" },
+    { "repo": "Eaglercraft-Archive/Eaglercraft-PBR-shaders", "shaders": true },
+    { "org": "Eaglercraft-Archive" },
+    { "repo": "eaglercraftx1-8/eaglercraftx1-8.github.io" },
+    { "repo": "nyasys/EaglerCraft-Website" },
+    { "repo": "x8rr/Eaglercraft-Extras" },
+    { "repo": "mrjo3000/--Eaglercraft-Clients---" },
+    { "repo": "dustinhale14-max/Eaglercraft-Clients-by-Dustin-Hale" },
+    { "repo": "chiikabu/webcraft" }
+  ]
+}
