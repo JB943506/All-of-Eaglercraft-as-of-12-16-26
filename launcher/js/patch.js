@@ -79,6 +79,46 @@
     ctx.restore();
   }
 
+  // a quasar: a white-hot core, a tilted accretion disk and twin jets (Quasoria's emblem)
+  function quasar(ctx, r, R, accent) {
+    const tilt = -0.5 + (r() - 0.5) * 0.3;
+    ctx.save();
+    ctx.rotate(tilt);
+    ctx.globalCompositeOperation = "lighter";
+    for (const dir of [-1, 1]) {   // jets
+      const g = ctx.createLinearGradient(0, 0, 0, dir * R * 0.95);
+      g.addColorStop(0, "rgba(160, 235, 255, 0.95)");
+      g.addColorStop(1, "rgba(120, 90, 255, 0)");
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.moveTo(-R * 0.05, 0);
+      ctx.lineTo(0, dir * R * 0.95);
+      ctx.lineTo(R * 0.05, 0);
+      ctx.fill();
+    }
+    ctx.save();   // disk
+    ctx.scale(1, 0.26);
+    const d = ctx.createRadialGradient(0, 0, R * 0.05, 0, 0, R * 0.62);
+    d.addColorStop(0, "rgba(255, 255, 255, 1)");
+    d.addColorStop(0.3, accent);
+    d.addColorStop(0.7, "rgba(90, 60, 220, 0.55)");
+    d.addColorStop(1, "rgba(60, 30, 160, 0)");
+    ctx.fillStyle = d;
+    ctx.beginPath();
+    ctx.arc(0, 0, R * 0.62, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+    const core = ctx.createRadialGradient(0, 0, 0, 0, 0, R * 0.2);   // core glow
+    core.addColorStop(0, "#ffffff");
+    core.addColorStop(0.4, "rgba(220, 200, 255, 0.9)");
+    core.addColorStop(1, "rgba(150, 110, 255, 0)");
+    ctx.fillStyle = core;
+    ctx.beginPath();
+    ctx.arc(0, 0, R * 0.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
   function ringed(ctx, r, R, c, accent) {
     const x = (r() - 0.5) * R * 0.35, y = -R * 0.05 + (r() - 0.5) * R * 0.2, pr = R * (0.26 + r() * 0.1);
     const tilt = -0.35 + (r() - 0.5) * 0.4;
@@ -202,7 +242,7 @@
     const ctx = canvas.getContext("2d");
     const r = rng("patch:" + b.id);
     const c = ERA[b.era] || ERA.strato;
-    const rim = RIM[b.kind] || RIM.release;
+    const rim = b.patch === "quasar" ? "#b98cff" : RIM[b.kind] || RIM.release;
     ctx.clearRect(0, 0, S, S);
     ctx.save();
     ctx.translate(S / 2, S / 2);
@@ -266,7 +306,8 @@
     ctx.stroke();
     ctx.globalAlpha = 1;
     // the craft
-    if (b.kind === "client") rocket(ctx, r, Ri, rim);
+    if (b.patch === "quasar") quasar(ctx, r, Ri, rim);
+    else if (b.kind === "client") rocket(ctx, r, Ri, rim);
     else if (b.kind === "modpack") station(ctx, r, Ri, rim);
     else if (b.kind === "oddity") comet(ctx, r, Ri, rim);
     else ringed(ctx, r, Ri, c, rim);

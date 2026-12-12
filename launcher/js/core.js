@@ -84,6 +84,9 @@
       for (const b of c.builds) byId.set(b.id, b);
       return c;
     });
+  // a linked build is played on its maker's site; everything else through play.html
+  const launchHref = (b) => (b.linked ? b.url : `play.html?id=${encodeURIComponent(b.id)}`);
+  const launchAttrs = (b) => (b.linked ? `href="${esc(b.url)}" target="_blank" rel="noopener"` : `href="play.html?id=${encodeURIComponent(b.id)}"`);
   const rawUrl = (b) => `https://raw.githubusercontent.com/${CAT.repo}/${CAT.ref}/${b.file.split("/").map(encodeURIComponent).join("/")}`;
   const extraUrl = (x) => `https://raw.githubusercontent.com/${CAT.repo}/${CAT.ref}/${x.path.split("/").map(encodeURIComponent).join("/")}`;
   const repoUrl = (b) => `https://github.com/${CAT.repo}/blob/${CAT.ref}/${b.file.split("/").map(encodeURIComponent).join("/")}`;
@@ -120,7 +123,7 @@
     try {
       const keys = await (await caches.open(CACHE)).keys();
       const urls = new Set(keys.map((k) => k.url));
-      for (const b of CAT.builds) if (urls.has(rawUrl(b))) out.add(b.id);
+      for (const b of CAT.builds) if (!b.linked && urls.has(rawUrl(b))) out.add(b.id);
     } catch {}
     return out;
   }
@@ -233,7 +236,7 @@
     byId,
     store, favs, toggleFav, log, logLaunch,
     fmtBytes, fmtAgo, esc, KIND, baseLabel,
-    rawUrl, extraUrl, repoUrl,
+    rawUrl, extraUrl, repoUrl, launchHref, launchAttrs,
     wasmGC, jspi, wasmReady,
     stowed, stowedSet, unstow, fetchBuild, downloadBuild, downloadExtra, saveBlob,
     toast,

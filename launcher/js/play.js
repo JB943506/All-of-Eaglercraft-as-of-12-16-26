@@ -140,6 +140,7 @@
       $("#pTitle").textContent = "Unknown build";
       return fail("Unknown build", "That build isn't in the catalog. It may have been renamed; pick it again from the hangar.");
     }
+    if (b.linked) return location.replace(b.url);   // played on its maker's site
     document.title = `${b.title} · Aerospace Launcher`;
     $("#pTitle").textContent = b.title;
     $("#pSub").textContent = `${A.baseLabel(b.base)} · ${b.rt.toUpperCase()} · ${A.fmtBytes(b.size)}`;

@@ -1,6 +1,9 @@
 /*
  * Procedural celestial thumbnails. Every era is a different kind of cosmic object,
  * and every entry gets its own seeded variation, so all cards look distinct.
+ *
+ * Based on js/thumbs.js from QuasoriaLauncher by QuasoriaClient
+ * (github.com/QuasoriaClient/QuasoriaLauncher), extended with the client-war scenes.
  */
 (() => {
   "use strict";

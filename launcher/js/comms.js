@@ -238,7 +238,7 @@
     if (/26|1\.2[01]|any/.test(v)) want.push((b) => /^26\./.test(b.base));
     if (/1\.12|any/.test(v)) want.push((b) => /^1\.12/.test(b.base));
     if (/1\.8|any|→/.test(v) || !want.length) want.push((b) => /^1\.8/.test(b.base));
-    return A.cat.builds.filter((b) => want.some((f) => f(b)) && b.kind !== "oddity");
+    return A.cat.builds.filter((b) => !b.linked && want.some((f) => f(b)) && b.kind !== "oddity");
   }
   function defaultBuild(list) {
     const pref = ["eaglercraftx-1.8-official-2026-11", "eaglercraft-1.12.2-wasm", "eaglercraft-26.3", "eaglercraft-26.2-official-2026-11"];

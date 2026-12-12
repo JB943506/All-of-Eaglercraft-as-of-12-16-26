@@ -11,9 +11,11 @@ A collection of single-file, offline Eaglercraft builds and clients. Download an
 - **Shaders**: the builds with PBR shaders built in, plus shader and PBR packs, to download or launch.
 - **Cargo**: resource packs, skins (with a preview) and worlds from `extras/`.
 - **Flight log**: recent launches, favourites, stowed builds and storage use.
-- The **Aerospace vs Quasoria Client** war card, and a physically based view of Earth from orbit drawn on the GPU (with a lighter 2D sky for machines without hardware acceleration).
+- The **Aerospace vs Quasoria Client** war card (Aerospace Client by MilkdromedaStudios, and the real [Quasoria Client](https://github.com/QuasoriaClient/Quasoria-Client) by QuasoriaClient, played from its official site), and a physically based view of Earth from orbit drawn on the GPU (with a lighter 2D sky for machines without hardware acceleration).
 
 Pages holds only the launcher: the builds are several GB, far over the 1 GB Pages limit. At deploy, `tools/build-catalog.mjs` lists the builds at that commit into `launcher/data/catalog.json`, and the launcher fetches each one from `raw.githubusercontent.com` at that commit. Details for each build (title, base version, kind) are in `launcher/data/meta.json`; the server list is `launcher/data/servers.json`.
+
+**Credits:** parts of the launcher come from [QuasoriaLauncher](https://github.com/QuasoriaClient/QuasoriaLauncher) by QuasoriaClient, by way of the [MilkdromedaStudios/QuasoriaLauncher](https://github.com/MilkdromedaStudios/QuasoriaLauncher) fork: `js/noise.js` (unchanged), `js/thumbs.js` (extended) and the font setup in `assets/fonts/`. Quasoria Client itself isn't stored here. The hangar and the war card link to [its official site](https://quasoriaclient.github.io/Quasoria-Client/), and its author keeps control of it (`launcher/data/linked.json`).
 
 **Setup:** Settings → Pages → Build and deployment → Source: **GitHub Actions**. The next push to `main` (or running "Deploy launcher to Pages" by hand) publishes it.
 
