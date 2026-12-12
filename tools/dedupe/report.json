@@ -1,0 +1,41 @@
+{
+ "removed": [
+  {
+   "file": "DragonX V4.html",
+   "keptAs": "EaglercraftX 1.8 Intl.html",
+   "reason": "exact copy (same bytes)",
+   "size": 22112144,
+   "date": "2026-12-12"
+  },
+  {
+   "file": "EntropyX 1.8.html",
+   "keptAs": "EntropyX 1.8 WASM.html",
+   "reason": "exact copy (same bytes)",
+   "size": 20322509,
+   "date": "2026-12-12"
+  }
+ ],
+ "lookalikes": [
+  {
+   "a": "v1.0.7 WASM 1.html",
+   "b": "v1.0.7 JS 1.html",
+   "similarity": 0.9978
+  },
+  {
+   "a": "DragonX Outspect.html",
+   "b": "demon.html",
+   "similarity": 0.9916
+  },
+  {
+   "a": "Eaglercraft 1.12.2 WASM.html",
+   "b": "Eaglercraft Custom 1.12.2 Beta.html",
+   "similarity": 0.9855
+  },
+  {
+   "a": "Eaglercraft 26.2 u2.html",
+   "b": "WispCraft Eaglercraft 26.2 u2.html",
+   "similarity": 0.9804
+  }
+ ],
+ "_about": "Written by tools/dedupe.mjs: duplicates it removed, and look-alikes it found and left for a person to judge."
+}

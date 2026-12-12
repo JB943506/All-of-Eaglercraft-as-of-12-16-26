@@ -153,12 +153,6 @@
    "base": "1.8",
    "rt": "js"
   },
-  "DragonX V4.html": {
-   "title": "DragonX v4",
-   "kind": "client",
-   "base": "1.8",
-   "rt": "js"
-  },
   "EB Client Nextgen CU7.html": {
    "title": "EB Client NextGen CU7",
    "kind": "client",
@@ -570,7 +564,10 @@
    "title": "DragonX 1.8 (International)",
    "kind": "client",
    "base": "1.8",
-   "rt": "js"
+   "rt": "js",
+   "aka": [
+    "DragonX v4"
+   ]
   },
   "EaglercraftX 1.8 Official 2026-11.html": {
    "title": "EaglercraftX 1.8 (official, Nov 2026)",
@@ -636,13 +633,10 @@
    "title": "EntropyX 1.8 WASM",
    "kind": "client",
    "base": "1.8",
-   "rt": "wasm"
-  },
-  "EntropyX 1.8.html": {
-   "title": "EntropyX 1.8",
-   "kind": "client",
-   "base": "1.8",
-   "rt": "wasm"
+   "rt": "wasm",
+   "aka": [
+    "EntropyX 1.8"
+   ]
   },
   "ForestX Client.html": {
    "title": "ForestX Client",
