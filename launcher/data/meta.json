@@ -860,6 +860,1164 @@
    "kind": "client",
    "base": "1.12",
    "rt": "wasm"
+  },
+  "Eaglercraft 1.12.2 WASM (version list).html": {
+   "title": "Eaglercraft 1.12.2 WASM",
+   "kind": "release",
+   "base": "1.12.2",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.12 WASM-GC",
+   "source": "https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2-WASM.html",
+   "aka": [
+    "Eaglercraft-1.12.2 WASM"
+   ]
+  },
+  "Eaglercraft 1.12.2 (version list).html": {
+   "title": "Eaglercraft 1.12.2",
+   "kind": "release",
+   "base": "1.12.2",
+   "rt": "js",
+   "source": "https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2.html",
+   "aka": [
+    "Eaglercraft-1.12.2"
+   ]
+  },
+  "EaglercraftX Shaders 1.8 International.html": {
+   "title": "EaglercraftX Shaders 1.8 International",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "shaders": true,
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-PBR-shaders/blob/488c793f20ce666eec471493c36f674ed16d6a41/Stable-Offline-Downloads/EaglercraftX_Shaders_1.8_Offline_International.html"
+  },
+  "EaglercraftX Shaders 1.8 en US.html": {
+   "title": "EaglercraftX Shaders 1.8 en US",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "shaders": true,
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-PBR-shaders/blob/488c793f20ce666eec471493c36f674ed16d6a41/Stable-Offline-Downloads/EaglercraftX_Shaders_1.8_Offline_en_US.html"
+  },
+  "EaglerReborn beta 1.0 International.html": {
+   "title": "EaglerReborn beta 1.0 (International)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Eagler Reborn",
+   "source": "https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglerReborn beta 1.0 en US.html": {
+   "title": "EaglerReborn beta 1.0 (en US)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Eagler Reborn",
+   "source": "https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "Eaglercraft 1.5.2 SP2 (Archive).html": {
+   "title": "Eaglercraft 1.5.2 SP2",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "js",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/stable-download/Offline_Download_Version.html"
+  },
+  "EaglerReborn beta1.2 1.8 en US.html": {
+   "title": "EaglerReborn beta1.2 1.8 en US",
+   "kind": "release",
+   "base": "b1.2",
+   "rt": "js",
+   "htmlTitle": "Eagler Reborn",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled/blob/e271dde42c628873f240b4d7301a63f16f4530b6/EaglerReborn_beta1.2_1.8_Offline_en_US.html"
+  },
+  "Eaglerreborn beta1.2 1.8 International.html": {
+   "title": "Eaglerreborn beta1.2 1.8 International",
+   "kind": "release",
+   "base": "b1.2",
+   "rt": "js",
+   "htmlTitle": "Eagler Reborn",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled/blob/e271dde42c628873f240b4d7301a63f16f4530b6/Eaglerreborn_beta1.2_1.8_Offline_International.html"
+  },
+  "EaglerReborn old en US.html": {
+   "title": "EaglerReborn, early build (en US)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Eagler Reborn",
+   "source": "https://github.com/Eaglercraft-Archive/EaglerReborn-compiled-old/blob/f4970499026e6ab39b97a6cc8d4d0323a0f3e746/Stable-download/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "Fuchsia-X 1.5.2.html": {
+   "title": "Fuchsia-X",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "source": "https://github.com/Eaglercraft-Archive/Fuchsia-X-1.5.2-SRC/blob/e17157852d20b2196de2970ea5ad9df66bf924bb/stable-download/Offline_Download_Version.html"
+  },
+  "EaglerForge Injected 1.8.html": {
+   "title": "EaglerForge (injected)",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/injected-eaglerforge/blob/1516a36afafea3011ede90bd42157fe4a9f94e42/processed.html"
+  },
+  "Kone Client 1.8.html": {
+   "title": "Kone Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/Eaglercraft-Archive/Koneclient-1.8-web/blob/1d44d043bb182619637a512722d672d885016c96/offlineDownload.html"
+  },
+  "OddFuture Client 1.5.2.html": {
+   "title": "OddFuture Client",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "source": "https://github.com/Eaglercraft-Archive/OddFuture-1.5.2-SRC/blob/2a5954e79436c1b175bf91b11facb3d74496063c/stable-download/Offline_Download_Version.html"
+  },
+  "Resent 3.8 Patch-0 International.html": {
+   "title": "Resent 3.8 Patch-0 International",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Resent Client",
+   "source": "https://github.com/Eaglercraft-Archive/Resent-3.8_Patch-0-offline/blob/d439d4cd7498e49d9ffcf1783aa42dc083cfb4c5/Resent_3.8_Patch-0_Offline_International.html"
+  },
+  "Resent 3.8 Patch-0 US.html": {
+   "title": "Resent 3.8 Patch-0 US",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Resent Client",
+   "source": "https://github.com/Eaglercraft-Archive/Resent-3.8_Patch-0-offline/blob/d439d4cd7498e49d9ffcf1783aa42dc083cfb4c5/Resent_3.8_Patch-0_Offline_US.html"
+  },
+  "EaglercraftX 1.8 u53 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u53 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u53 International unminified.html": {
+   "title": "EaglercraftX 1.8 u53 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u50 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u50 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u50 International unminified.html": {
+   "title": "EaglercraftX 1.8 u50 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u48 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u48 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u48 International unminified.html": {
+   "title": "EaglercraftX 1.8 u48 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u43 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u43 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u43 International unminified.html": {
+   "title": "EaglercraftX 1.8 u43 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u40 International unminified.html": {
+   "title": "EaglercraftX 1.8 u40 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u40/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u39 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u39 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u39 International unminified.html": {
+   "title": "EaglercraftX 1.8 u39 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u38 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u38 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u38 International unminified.html": {
+   "title": "EaglercraftX 1.8 u38 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "EaglercraftX 1.8 u35 en US unminified.html": {
+   "title": "EaglercraftX 1.8 u35 (en US, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_en_US.html",
+   "aka": [
+    "EaglercraftX 1.8 en US"
+   ]
+  },
+  "EaglercraftX 1.8 u35 International unminified.html": {
+   "title": "EaglercraftX 1.8 u35 (International, unminified)",
+   "kind": "release",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_International.html",
+   "aka": [
+    "EaglercraftX 1.8 International"
+   ]
+  },
+  "Eaglercraft 1.12 u2 en US unminified.html": {
+   "title": "Eaglercraft 1.12 u2 (en US, unminified)",
+   "kind": "release",
+   "base": "1.12",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft 1.12.2",
+   "source": "https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds-1.12/releases/download/u2/Eaglercraft_1.12_Offline_en_US.html",
+   "aka": [
+    "Eaglercraft 1.12 en US"
+   ]
+  },
+  "Precision Client Beta 1.5.2.html": {
+   "title": "Precision Client Beta",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "Precision Client (1.5.2-beta_0.1.1) Offline",
+   "source": "https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/1.5.2/PrecisionBeta.html",
+   "aka": [
+    "PrecisionBeta"
+   ]
+  },
+  "Eaglercraft Infdev-20100630-1.html": {
+   "title": "Eaglercraft Infdev-20100630-1",
+   "kind": "release",
+   "base": "infdev",
+   "rt": "js",
+   "htmlTitle": "Infdev-20100630-1",
+   "source": "https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/infdev/Infdev-20100630-1.html"
+  },
+  "EaglerForge u48 v2.7.html": {
+   "title": "EaglerForge u48 v2.7",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EFI v2.7",
+   "source": "https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/modded/1.8/ef_u48_v2.7_minify.html",
+   "aka": [
+    "ef u48 v2.7"
+   ]
+  },
+  "Eaglercraft 1.0 WASM.html": {
+   "title": "Eaglercraft 1.0 WASM",
+   "kind": "release",
+   "base": "1.0",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.0 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.0-wasm.html"
+  },
+  "Eaglercraft 1.0.html": {
+   "title": "Eaglercraft 1.0",
+   "kind": "release",
+   "base": "1.0",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft 1.0.0",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.0.html"
+  },
+  "Eaglercraft 1.1.html": {
+   "title": "Eaglercraft 1.1",
+   "kind": "release",
+   "base": "1.1",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.1.html"
+  },
+  "Eaglercraft 1.12.2 WASM (nyasys).html": {
+   "title": "Eaglercraft 1.12.2 WASM",
+   "kind": "release",
+   "base": "1.12.2",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.12 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.12.2-wasm.html"
+  },
+  "Eaglercraft 1.12.2.html": {
+   "title": "Eaglercraft 1.12.2",
+   "kind": "release",
+   "base": "1.12.2",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.12.2.html"
+  },
+  "Eaglercraft 1.13.2 WASM.html": {
+   "title": "Eaglercraft 1.13.2 WASM",
+   "kind": "release",
+   "base": "1.13.2",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.13 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.13.2-wasm.html"
+  },
+  "Eaglercraft 1.13.2.html": {
+   "title": "Eaglercraft 1.13.2",
+   "kind": "release",
+   "base": "1.13.2",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft 1.15.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.13.2.html"
+  },
+  "Eaglercraft 1.14.4 WASM (nyasys).html": {
+   "title": "Eaglercraft 1.14.4 WASM",
+   "kind": "release",
+   "base": "1.14.4",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.14.4 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.14.4-wasm.html"
+  },
+  "Eaglercraft 1.14.4.html": {
+   "title": "Eaglercraft 1.14.4",
+   "kind": "release",
+   "base": "1.14.4",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.14.4.html"
+  },
+  "Eaglercraft 1.15.2 WASM (nyasys).html": {
+   "title": "Eaglercraft 1.15.2 WASM",
+   "kind": "release",
+   "base": "1.15.2",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.15.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.15.2-wasm.html"
+  },
+  "Eaglercraft 1.16.5 WASM.html": {
+   "title": "Eaglercraft 1.16.5 WASM",
+   "kind": "release",
+   "base": "1.16.5",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.16.5 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.16.5-wasm.html"
+  },
+  "Eaglercraft 1.16.5.html": {
+   "title": "Eaglercraft 1.16.5",
+   "kind": "release",
+   "base": "1.16.5",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.16.5 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.16.5.html"
+  },
+  "Eaglercraft 1.19.4 WASM.html": {
+   "title": "Eaglercraft 1.19.4 WASM",
+   "kind": "release",
+   "base": "1.19.4",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.19.4 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.19.4-wasm.html"
+  },
+  "Eaglercraft 1.19.4.html": {
+   "title": "Eaglercraft 1.19.4",
+   "kind": "release",
+   "base": "1.19.4",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.19.4.html"
+  },
+  "Eaglercraft 1.2.3 WASM.html": {
+   "title": "Eaglercraft 1.2.3 WASM",
+   "kind": "release",
+   "base": "1.2.3",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.2.3 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.2.3-wasm.html"
+  },
+  "Eaglercraft 1.2.3.html": {
+   "title": "Eaglercraft 1.2.3",
+   "kind": "release",
+   "base": "1.2.3",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.2.3.html"
+  },
+  "Eaglercraft 1.2.5 WASM.html": {
+   "title": "Eaglercraft 1.2.5 WASM",
+   "kind": "release",
+   "base": "1.2.5",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.2.5-wasm.html"
+  },
+  "Eaglercraft 1.2.5.html": {
+   "title": "Eaglercraft 1.2.5",
+   "kind": "release",
+   "base": "1.2.5",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.2.5.html"
+  },
+  "Eaglercraft 1.20.6 WASM.html": {
+   "title": "Eaglercraft 1.20.6 WASM",
+   "kind": "release",
+   "base": "1.20.6",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.20.6 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.20.6-wasm.html"
+  },
+  "Eaglercraft 1.21.11 WASM.html": {
+   "title": "Eaglercraft 1.21.11 WASM",
+   "kind": "release",
+   "base": "1.21.11",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.12 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.21.11-wasm.html"
+  },
+  "Eaglercraft 1.21.11.html": {
+   "title": "Eaglercraft 1.21.11",
+   "kind": "release",
+   "base": "1.21.11",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.21.11.html"
+  },
+  "Eaglercraft 1.3.2 WASM.html": {
+   "title": "Eaglercraft 1.3.2 WASM",
+   "kind": "release",
+   "base": "1.3.2",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.3.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.3.2-wasm.html"
+  },
+  "Eaglercraft 1.4.7 WASM.html": {
+   "title": "Eaglercraft 1.4.7 WASM",
+   "kind": "release",
+   "base": "1.4.7",
+   "rt": "wasm",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.4.7-wasm.html"
+  },
+  "Eaglercraft 1.4.7 (nyasys).html": {
+   "title": "Eaglercraft 1.4.7",
+   "kind": "release",
+   "base": "1.4.7",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Alpha 1.0.6_03",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.4.7.html"
+  },
+  "Eaglercraft 1.5.2 WASM.html": {
+   "title": "Eaglercraft 1.5.2 WASM",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.5.2 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.5.2-wasm.html"
+  },
+  "Eaglercraft 1.6.4.html": {
+   "title": "Eaglercraft 1.6.4",
+   "kind": "release",
+   "base": "1.6.4",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.6.4.html"
+  },
+  "Eaglercraft 1.7.10 WASM.html": {
+   "title": "Eaglercraft 1.7.10 WASM",
+   "kind": "release",
+   "base": "1.7.10",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.7.10-wasm.html"
+  },
+  "Eaglercraft 1.7.10.html": {
+   "title": "Eaglercraft 1.7.10",
+   "kind": "release",
+   "base": "1.7.10",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.7.10.html"
+  },
+  "Eaglercraft 1.8.8 WASM.html": {
+   "title": "Eaglercraft 1.8.8 WASM",
+   "kind": "release",
+   "base": "1.8.8",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.8.8-wasm.html"
+  },
+  "Eaglercraft 1.8.8.html": {
+   "title": "Eaglercraft 1.8.8",
+   "kind": "release",
+   "base": "1.8.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.8.8.html"
+  },
+  "Eaglercraft 1.9.4 WASM.html": {
+   "title": "Eaglercraft 1.9.4 WASM",
+   "kind": "release",
+   "base": "1.9.4",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 1.9.4 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.9.4-wasm.html"
+  },
+  "Eaglercraft 1.9.4.html": {
+   "title": "Eaglercraft 1.9.4",
+   "kind": "release",
+   "base": "1.9.4",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/1.9.4.html"
+  },
+  "Eaglercraft 26.1.2 WASM.html": {
+   "title": "Eaglercraft 26.1.2 WASM",
+   "kind": "release",
+   "base": "26.1.2",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 26.1.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/26.1.2-wasm.html"
+  },
+  "Eaglercraft 26.2 WASM.html": {
+   "title": "Eaglercraft 26.2 WASM",
+   "kind": "release",
+   "base": "26.2",
+   "rt": "wasm",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/26.2-wasm.html"
+  },
+  "Eaglercraft 26.3 WASM.html": {
+   "title": "Eaglercraft 26.3 WASM",
+   "kind": "release",
+   "base": "26.3",
+   "rt": "wasm",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/26.3-wasm.html"
+  },
+  "Aero Client.html": {
+   "title": "Aero Client",
+   "kind": "client",
+   "base": "1.12.2",
+   "rt": "js",
+   "htmlTitle": "Aero Client 1.12.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Aero%20Client.html"
+  },
+  "Astra Client 2-1.8.8.html": {
+   "title": "Astra Client 2-1.8.8",
+   "kind": "client",
+   "base": "1.8.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Astra%20Client%202-1.8.8.html"
+  },
+  "Astra Client.html": {
+   "title": "Astra Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Astra%20Client.html"
+  },
+  "DragonX New Click GUI.html": {
+   "title": "DragonX New Click GUI",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Dragon-X V2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/DragonX%20New%20Click%20GUI.html"
+  },
+  "EB Client 1.14.4.html": {
+   "title": "EB Client 1.14.4",
+   "kind": "client",
+   "base": "1.14.4",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.14.4 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/EB%20Client%201.14.4.html"
+  },
+  "EB Client 1.8.8.html": {
+   "title": "EB Client 1.8.8",
+   "kind": "client",
+   "base": "1.8.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/EB%20Client%201.8.8.html"
+  },
+  "EB Client.html": {
+   "title": "EB Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/EB%20Client.html"
+  },
+  "Eclipse Client.html": {
+   "title": "Eclipse Client",
+   "kind": "client",
+   "base": "1.8.8",
+   "rt": "js",
+   "htmlTitle": "Eclipse Client | PVP 1.8.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Eclipse%20Client.html"
+  },
+  "Forge 1.6.4.html": {
+   "title": "Forge 1.6.4",
+   "kind": "modpack",
+   "base": "1.6.4",
+   "rt": "wasm",
+   "htmlTitle": "Eagler Modpack WASM-GC Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Forge%201.6.4.html"
+  },
+  "GX-Client.html": {
+   "title": "GX Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm",
+   "htmlTitle": "GX-Client WASM",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/GX-Client.html"
+  },
+  "Huzzium Client.html": {
+   "title": "Huzzium Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Huzzium%20Client.html"
+  },
+  "Kozmo Client.html": {
+   "title": "Kozmo Client",
+   "kind": "client",
+   "base": "1.12.2",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft 1.12.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Kozmo%20Client.html"
+  },
+  "Larp Client 1.12.2.html": {
+   "title": "Larp Client 1.12.2",
+   "kind": "client",
+   "base": "1.12.2",
+   "rt": "js",
+   "htmlTitle": "larpc-1.12",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Larp%20Client%201.12.2.html"
+  },
+  "Larp Client 1.14.4.html": {
+   "title": "Larp Client 1.14.4",
+   "kind": "client",
+   "base": "1.14.4",
+   "rt": "js",
+   "htmlTitle": "larpc-1.14",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Larp%20Client%201.14.4.html"
+  },
+  "Myven Client.html": {
+   "title": "Myven Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Myven%20Client.html"
+  },
+  "Pi Client (nyasys).html": {
+   "title": "Pi Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/PiClient.html",
+   "aka": [
+    "PiClient"
+   ]
+  },
+  "Pixel Client.html": {
+   "title": "Pixel Client",
+   "kind": "client",
+   "base": "1.12.2",
+   "rt": "wasm",
+   "htmlTitle": "PixelClient 1.12.2 WASM",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Pixel%20Client.html"
+  },
+  "Precision Client.html": {
+   "title": "Precision Client",
+   "kind": "client",
+   "base": "1.0.0",
+   "rt": "js",
+   "htmlTitle": "Precision Client 1.0.0",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Precision%20Client.html"
+  },
+  "Reflex Client.html": {
+   "title": "Reflex Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Reflex%20Client.html"
+  },
+  "Resent Client.html": {
+   "title": "Resent Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Resent%20Client.html"
+  },
+  "Shadow Network.html": {
+   "title": "Shadow Network",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Shadow%20Network.html"
+  },
+  "Shadow Client 2.5 1.8.8 International.html": {
+   "title": "Shadow Client 2.5 1.8.8 International",
+   "kind": "client",
+   "base": "1.8.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Shadow_Client_2.5_1.8.8_International.html"
+  },
+  "Shadow Client en US.html": {
+   "title": "Shadow Client en US",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Shadow_Client_en_US.html"
+  },
+  "Tuff Client Beta.html": {
+   "title": "Tuff Client Beta",
+   "kind": "client",
+   "base": "beta",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.12 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Tuff%20Client%20Beta.html"
+  },
+  "UwUClient v1 Full.html": {
+   "title": "UwUClient v1 Full",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/UwUClient%20v1%20Full.html"
+  },
+  "Eaglercraft alpha-1.0.16 02 WASM.html": {
+   "title": "Eaglercraft alpha-1.0.16 02 WASM",
+   "kind": "release",
+   "base": "a1.0.16",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/alpha-1.0.16_02-wasm.html"
+  },
+  "Eaglercraft alpha-1.0.6 03.html": {
+   "title": "Eaglercraft alpha-1.0.6 03",
+   "kind": "release",
+   "base": "a1.0.6",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/alpha-1.0.6_03.html"
+  },
+  "Eaglercraft alpha-1.1.2 01.html": {
+   "title": "Eaglercraft alpha-1.1.2 01",
+   "kind": "release",
+   "base": "a1.1.2",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/alpha-1.1.2_01.html"
+  },
+  "Eaglercraft alpha-1.2.6 WASM.html": {
+   "title": "Eaglercraft alpha-1.2.6 WASM",
+   "kind": "release",
+   "base": "a1.2.6",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/alpha-1.2.6-wasm.html"
+  },
+  "Eaglercraft alpha-1.2.6.html": {
+   "title": "Eaglercraft alpha-1.2.6",
+   "kind": "release",
+   "base": "a1.2.6",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/alpha-1.2.6.html"
+  },
+  "Eaglercraft beta-1.0.2.html": {
+   "title": "Eaglercraft beta-1.0.2",
+   "kind": "release",
+   "base": "b1.0.2",
+   "rt": "wasm",
+   "htmlTitle": "Beta 1.0.2 WASM",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.0.2.html"
+  },
+  "Eaglercraft beta-1.1.html": {
+   "title": "Eaglercraft beta-1.1",
+   "kind": "release",
+   "base": "b1.1",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Offline",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.1.html"
+  },
+  "Eaglercraft beta-1.3 WASM.html": {
+   "title": "Eaglercraft beta-1.3 WASM",
+   "kind": "release",
+   "base": "b1.3",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.3-wasm.html"
+  },
+  "Eaglercraft beta-1.3.html": {
+   "title": "Eaglercraft beta-1.3",
+   "kind": "release",
+   "base": "b1.3",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.3.html"
+  },
+  "Eaglercraft beta-1.6.4.html": {
+   "title": "Eaglercraft beta-1.6.4",
+   "kind": "release",
+   "base": "b1.6.4",
+   "rt": "js",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.6.4.html"
+  },
+  "Eaglercraft beta-1.7.3.html": {
+   "title": "Eaglercraft beta-1.7.3",
+   "kind": "release",
+   "base": "b1.7.3",
+   "rt": "js",
+   "htmlTitle": "Beta 1.7.3",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.7.3.html"
+  },
+  "Eaglercraft beta-1.8.1 WASM.html": {
+   "title": "Eaglercraft beta-1.8.1 WASM",
+   "kind": "release",
+   "base": "b1.8.1",
+   "rt": "wasm",
+   "htmlTitle": "EaglercraftX 1.8 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.8.1-wasm.html"
+  },
+  "Eaglercraft beta-1.8.1.html": {
+   "title": "Eaglercraft beta-1.8.1",
+   "kind": "release",
+   "base": "b1.8.1",
+   "rt": "js",
+   "htmlTitle": "EaglercraftX 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.8.1.html"
+  },
+  "Eaglercraft beta-1.9 WASM.html": {
+   "title": "Eaglercraft beta-1.9 WASM",
+   "kind": "release",
+   "base": "b1.9",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft Beta 1.9 Pre 5 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.9-wasm.html"
+  },
+  "Eaglercraft beta-1.9.html": {
+   "title": "Eaglercraft beta-1.9",
+   "kind": "release",
+   "base": "b1.9",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft Beta 1.9 Pre 5",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/beta-1.9.html"
+  },
+  "Eaglercraft classic-0.0.22a-05 WASM.html": {
+   "title": "Eaglercraft classic-0.0.22a-05 WASM",
+   "kind": "release",
+   "base": "c0.0",
+   "rt": "wasm",
+   "htmlTitle": "Classic 0.0.22a_5 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/classic-0.0.22a-05-wasm.html"
+  },
+  "Eaglercraft classic-0.0.23a-01 WASM.html": {
+   "title": "Eaglercraft classic-0.0.23a-01 WASM",
+   "kind": "release",
+   "base": "c0.0",
+   "rt": "wasm",
+   "htmlTitle": "Classic 0.0.23a_01 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/classic-0.0.23a-01-wasm.html"
+  },
+  "Eaglercraft classic-0.0.24a-03 WASM.html": {
+   "title": "Eaglercraft classic-0.0.24a-03 WASM",
+   "kind": "release",
+   "base": "c0.0",
+   "rt": "wasm",
+   "htmlTitle": "Classic 0.24_3 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/classic-0.0.24a-03-wasm.html"
+  },
+  "Eaglercraft classic-0.3.0 WASM.html": {
+   "title": "Eaglercraft classic-0.3.0 WASM",
+   "kind": "release",
+   "base": "c0.3",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 0.3.0",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/classic-0.3.0-wasm.html"
+  },
+  "efi-1.12.2.html": {
+   "title": "efi-1.12.2",
+   "kind": "release",
+   "base": "1.12.2",
+   "rt": "js",
+   "htmlTitle": "EFI v2.7.97 on 1.12.2",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/efi-1.12.2.html"
+  },
+  "efi-1.8.8.html": {
+   "title": "efi-1.8.8",
+   "kind": "release",
+   "base": "1.8.8",
+   "rt": "js",
+   "htmlTitle": "EFI v2.7.97 on 1.8",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/efi-1.8.8.html"
+  },
+  "flameclient 3.7.html": {
+   "title": "Flame Client 3.7",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "FlameClient",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/flameclient%203.7.html"
+  },
+  "Eaglercraft indev-20100214 WASM.html": {
+   "title": "Eaglercraft indev-20100214 WASM",
+   "kind": "release",
+   "base": "indev",
+   "rt": "wasm",
+   "htmlTitle": "Indev 20100214 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/indev-20100214-wasm.html"
+  },
+  "Eaglercraft indev-20100214.html": {
+   "title": "Eaglercraft indev-20100214",
+   "kind": "release",
+   "base": "indev",
+   "rt": "js",
+   "htmlTitle": "Indev 20100214 JS",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/indev-20100214.html"
+  },
+  "Eaglercraft indev-20100219 WASM.html": {
+   "title": "Eaglercraft indev-20100219 WASM",
+   "kind": "release",
+   "base": "indev",
+   "rt": "wasm",
+   "htmlTitle": "Eaglercraft 20100219 WASM-GC",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/indev-20100219-wasm.html"
+  },
+  "Eaglercraft infdev WASM.html": {
+   "title": "Eaglercraft infdev WASM",
+   "kind": "release",
+   "base": "infdev",
+   "rt": "wasm",
+   "htmlTitle": "Infdev",
+   "source": "https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/infdev-wasm.html"
+  },
+  "Eaglercraft 1.11.2 (x8rr).html": {
+   "title": "Eaglercraft 1.11.2",
+   "kind": "release",
+   "base": "1.11",
+   "rt": "js",
+   "htmlTitle": "EaglercraftZ 1.11",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.11/eag1_11_2.html",
+   "aka": [
+    "eag1 11 2"
+   ]
+  },
+  "Precision Client 1.5.2 (x8rr).html": {
+   "title": "Precision Client 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "Precision Client (1.5.2-beta_0.1.8.4) Offline",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/PrecisionClient.html",
+   "aka": [
+    "PrecisionClient"
+   ]
+  },
+  "Eaglercraft 1.5 (x8rr).html": {
+   "title": "Eaglercraft 1.5.2",
+   "kind": "release",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "Eaglercraft 1.5.2",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/eagler1.5.html",
+   "aka": [
+    "eagler1.5"
+   ]
+  },
+  "Kerosene Client 1.5.2 (x8rr).html": {
+   "title": "Kerosene Client 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "eagler",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/kerosene.html",
+   "aka": [
+    "kerosene"
+   ]
+  },
+  "Nit Client 1.5.2 (x8rr).html": {
+   "title": "Nit Client 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "eaglercraft local",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/nitclient.html",
+   "aka": [
+    "nitclient"
+   ]
+  },
+  "OddFuture Client 1.5.2 (x8rr).html": {
+   "title": "OddFuture Client 1.5.2",
+   "kind": "client",
+   "base": "1.5.2",
+   "rt": "js",
+   "htmlTitle": "OddFuture Client",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/oddfutureclient.html",
+   "aka": [
+    "oddfutureclient"
+   ]
+  },
+  "DragonX Lite.html": {
+   "title": "DragonX Lite",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/DragonXLite.html",
+   "aka": [
+    "DragonXLite"
+   ]
+  },
+  "EaglerReborn (x8rr).html": {
+   "title": "EaglerReborn",
+   "kind": "modpack",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/Eagler-Reborn.html",
+   "aka": [
+    "Eagler-Reborn"
+   ]
+  },
+  "Starlike Client (x8rr).html": {
+   "title": "Starlike Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/Starlike_Client.html"
+  },
+  "Pi Client 1.8 (x8rr).html": {
+   "title": "Pi Client",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "PiClient",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/pi-client.html",
+   "aka": [
+    "pi-client"
+   ]
+  },
+  "Eaglercraft 1.9.4 (x8rr).html": {
+   "title": "Eaglercraft 1.9.4",
+   "kind": "release",
+   "base": "1.9",
+   "rt": "js",
+   "htmlTitle": "EaglercraftL 1.9",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.9/eag1_9_4.html",
+   "aka": [
+    "eag1 9 4"
+   ]
+  },
+  "Resent Client 5.0.html": {
+   "title": "Resent Client 5.0",
+   "kind": "client",
+   "base": "1.8",
+   "rt": "js",
+   "htmlTitle": "Resent Client v5.0",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Resent%20Client%205.0.html"
+  },
+  "Eaglercraft Alpha.html": {
+   "title": "Eaglercraft Alpha",
+   "kind": "release",
+   "base": "alpha",
+   "rt": "js",
+   "htmlTitle": "Alpha v1.2.6",
+   "source": "https://github.com/dustinhale14-max/Eaglercraft-Clients-by-Dustin-Hale/blob/2b530e649c8536304852da17d673c1e22e50af38/Alpha_Offline_Download.html"
+  },
+  "Eaglercraft Beta 1.3.html": {
+   "title": "Eaglercraft Beta 1.3",
+   "kind": "release",
+   "base": "b1.3",
+   "rt": "js",
+   "htmlTitle": "eaglercraft local",
+   "source": "https://github.com/dustinhale14-max/Eaglercraft-Clients-by-Dustin-Hale/blob/2b530e649c8536304852da17d673c1e22e50af38/Eaglercraft_Beta_1.3_Offline_Download.html"
   }
  }
 }

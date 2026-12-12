@@ -1,0 +1,473 @@
+{
+ "_about": "Where each file in extras/ came from. Written by tools/import/import.mjs.",
+ "files": {
+  "extras/skins/01.default steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/01.default_steve.png"
+  },
+  "extras/skins/02.default alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/02.default_alex.png"
+  },
+  "extras/skins/03.tennis steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/03.tennis_steve.png"
+  },
+  "extras/skins/04.tennis alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/04.tennis_alex.png"
+  },
+  "extras/skins/05.tuxedo steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/05.tuxedo_steve.png"
+  },
+  "extras/skins/06.tuxedo alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/06.tuxedo_alex.png"
+  },
+  "extras/skins/07.athlete steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/07.athlete_steve.png"
+  },
+  "extras/skins/08.athlete alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/08.athlete_alex.png"
+  },
+  "extras/skins/09.cyclist steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/09.cyclist_steve.png"
+  },
+  "extras/skins/10.cyclist alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/10.cyclist_alex.png"
+  },
+  "extras/skins/11.boxer steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/11.boxer_steve.png"
+  },
+  "extras/skins/12.boxer alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/12.boxer_alex.png"
+  },
+  "extras/skins/13.prisoner steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/13.prisoner_steve.png"
+  },
+  "extras/skins/14.prisoner alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/14.prisoner_alex.png"
+  },
+  "extras/skins/15.scottish steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/15.scottish_steve.png"
+  },
+  "extras/skins/16.scottish alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/16.scottish_alex.png"
+  },
+  "extras/skins/17.dev steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/17.dev_steve.png"
+  },
+  "extras/skins/18.dev alex.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/18.dev_alex.png"
+  },
+  "extras/skins/19.herobrine.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/19.herobrine.png"
+  },
+  "extras/skins/20.barney.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/20.barney.png"
+  },
+  "extras/skins/21.slime.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/21.slime.png"
+  },
+  "extras/skins/22.noob.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/22.noob.png"
+  },
+  "extras/skins/23.trump.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/23.trump.png"
+  },
+  "extras/skins/24.notch.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/24.notch.png"
+  },
+  "extras/skins/25.creeper.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/25.creeper.png"
+  },
+  "extras/skins/26.zombie.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/26.zombie.png"
+  },
+  "extras/skins/27.pig.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/27.pig.png"
+  },
+  "extras/skins/28.squid.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/28.squid.png"
+  },
+  "extras/skins/29.mooshroom.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/ayuncraft-src/blob/609b40095c85220e8a8531a577046e74d6a6634f/lwjgl-rundir/resources/skins/29.mooshroom.png"
+  },
+  "extras/skins/01.default steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/01.default_steve.png"
+  },
+  "extras/skins/03.tennis steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/03.tennis_steve.png"
+  },
+  "extras/skins/05.tuxedo steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/05.tuxedo_steve.png"
+  },
+  "extras/skins/07.athlete steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/07.athlete_steve.png"
+  },
+  "extras/skins/09.cyclist steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/09.cyclist_steve.png"
+  },
+  "extras/skins/11.boxer steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/11.boxer_steve.png"
+  },
+  "extras/skins/13.prisoner steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/13.prisoner_steve.png"
+  },
+  "extras/skins/15.scottish steve (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/15.scottish_steve.png"
+  },
+  "extras/skins/19.herobrine (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/19.herobrine.png"
+  },
+  "extras/skins/22.zombie.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/DragonX-source/blob/d2985b5382ba069c4c2b27dbb1ab49ae0f10afa3/eaglerworkspace/desktopRuntime/resources/assets/eagler/skins/22.zombie.png"
+  },
+  "extras/skins/c01.minecon 2011.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c01.minecon_2011.png"
+  },
+  "extras/skins/c02.minecon 2012.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c02.minecon_2012.png"
+  },
+  "extras/skins/c03.minecon 2013.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c03.minecon_2013.png"
+  },
+  "extras/skins/c04.minecon 2015.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c04.minecon_2015.png"
+  },
+  "extras/skins/c05.minecon 2016.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c05.minecon_2016.png"
+  },
+  "extras/skins/c06.microsoft account.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c06.microsoft_account.png"
+  },
+  "extras/skins/c07.mapmaker.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c07.mapmaker.png"
+  },
+  "extras/skins/c08.mojang old.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c08.mojang_old.png"
+  },
+  "extras/skins/c09.mojang new.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c09.mojang_new.png"
+  },
+  "extras/skins/c10.jira mod.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c10.jira_mod.png"
+  },
+  "extras/skins/c11.mojang very old.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c11.mojang_very_old.png"
+  },
+  "extras/skins/c12.scrolls.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c12.scrolls.png"
+  },
+  "extras/skins/c13.cobalt.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c13.cobalt.png"
+  },
+  "extras/skins/c14.translator.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c14.translator.png"
+  },
+  "extras/skins/c15.millionth account.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c15.millionth_account.png"
+  },
+  "extras/skins/c16.prismarine.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c16.prismarine.png"
+  },
+  "extras/skins/c17.snowman.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c17.snowman.png"
+  },
+  "extras/skins/c18.spade.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c18.spade.png"
+  },
+  "extras/skins/c19.birthday.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c19.birthday.png"
+  },
+  "extras/skins/c20.db.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/lwjgl-rundir/resources/skins/c20.db.png"
+  },
+  "extras/skins/01.default steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/01.default_steve.png"
+  },
+  "extras/skins/02.default alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/02.default_alex.png"
+  },
+  "extras/skins/03.tennis steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/03.tennis_steve.png"
+  },
+  "extras/skins/04.tennis alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/04.tennis_alex.png"
+  },
+  "extras/skins/05.tuxedo steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/05.tuxedo_steve.png"
+  },
+  "extras/skins/06.tuxedo alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/06.tuxedo_alex.png"
+  },
+  "extras/skins/07.athlete steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/07.athlete_steve.png"
+  },
+  "extras/skins/08.athlete alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/08.athlete_alex.png"
+  },
+  "extras/skins/09.cyclist steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/09.cyclist_steve.png"
+  },
+  "extras/skins/10.cyclist alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/10.cyclist_alex.png"
+  },
+  "extras/skins/11.boxer steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/11.boxer_steve.png"
+  },
+  "extras/skins/13.prisoner steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/13.prisoner_steve.png"
+  },
+  "extras/skins/14.prisoner alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/14.prisoner_alex.png"
+  },
+  "extras/skins/15.scottish steve (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/15.scottish_steve.png"
+  },
+  "extras/skins/16.scottish alex (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/16.scottish_alex.png"
+  },
+  "extras/skins/17.developer steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/17.developer_steve.png"
+  },
+  "extras/skins/19.herobrine (Eaglercraft-Archive 2).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/19.herobrine.png"
+  },
+  "extras/skins/20.notch.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/20.notch.png"
+  },
+  "extras/skins/21.creeper.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/21.creeper.png"
+  },
+  "extras/skins/22.zombie (Eaglercraft-Archive).png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/22.zombie.png"
+  },
+  "extras/skins/23.pig.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/23.pig.png"
+  },
+  "extras/skins/24.mooshroom.png": {
+   "kind": "skin",
+   "source": "https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-v1.2-src/blob/29b524aa5218ea239b789ed3e41d44013ce8b060/sources/resources/assets/eagler/skins/24.mooshroom.png"
+  },
+  "extras/skins/aura-master.png": {
+   "kind": "skin",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/assets/skins/aura-master.png"
+  },
+  "extras/packs/! tóxica 16x.zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%C2%A75t%C3%B3xica%20%C2%A7816x.zip",
+   "credit": "Rh56"
+  },
+  "extras/packs/! Bombies [180k].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%20%20%20%20%C2%A7b%C2%A7lBombies%20%C2%A78%5B%C2%A7f180k%C2%A78%5D.zip",
+   "credit": "Tori, Bombie"
+  },
+  "extras/packs/! Lunar [16x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%20%20Lunar%20%5B%C2%A7816x%C2%A7f%5D.zip",
+   "credit": "lunox"
+  },
+  "extras/packs/! nebula [16x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%20%C2%A7bnebu%C2%A73l%C2%A7ba%20%C2%A78%5B%C2%A7f16%C2%A75x%C2%A78%5D%20(1).zip"
+  },
+  "extras/packs/! nebula [32x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%20%C2%A7bnebu%C2%A73l%C2%A7ba%20%C2%A78%5B%C2%A7f32%C2%A75x%C2%A78%5D.zip",
+   "credit": "Akooa, ItzStef"
+  },
+  "extras/packs/! fat cat [16x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%20%C2%A7bfat%20cat%20%C2%A7f%5B%C2%A7b16%C2%A77x%C2%A7f%5D.zip",
+   "credit": "looshy"
+  },
+  "extras/packs/! NicoFruit [16x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%20%20%C2%A7bNico%C2%A73Fruit%20%C2%A7f%5B16x%5D%20(1).zip"
+  },
+  "extras/packs/! xlexxd v3 [16x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%20%C2%A7bxlexxd%20v3%20%C2%A78%5B%C2%A7f16x%C2%A78%5D.zip",
+   "credit": "xlexxdd"
+  },
+  "extras/packs/! Blue Revamp 128x.zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%C2%A79Blue%20%C2%A77Revamp%20%C2%A78%C2%A7f128x%C2%A78.zip",
+   "credit": "Latenci"
+  },
+  "extras/packs/! Dynamic Duo Revamp [32x].zip": {
+   "kind": "pack",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/packs/!%20%C2%A7bDynamic%20%C2%A77Duo%20%C2%A78Revamp%20%C2%A78%5B%C2%A7732x%C2%A78%5D.zip",
+   "credit": "iSparkton"
+  },
+  "extras/skins/barbarian.png": {
+   "kind": "skin",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/skins/barbarian.png"
+  },
+  "extras/skins/ee.png": {
+   "kind": "skin",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/skins/ee.png"
+  },
+  "extras/skins/greenthing.png": {
+   "kind": "skin",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/skins/greenthing.png"
+  },
+  "extras/skins/royal-recruit.png": {
+   "kind": "skin",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/skins/royal-recruit.png"
+  },
+  "extras/worlds/Skyblock.epk": {
+   "kind": "world",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/worlds/Skyblock.epk"
+  },
+  "extras/worlds/Stampy's Lovely World.zip": {
+   "kind": "world",
+   "source": "https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/worlds/Stampy's%20Lovely%20World.zip"
+  },
+  "extras/skins/Glitched Steve.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/Glitched%20Steve.png"
+  },
+  "extras/skins/badboyhalo.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/badboyhalo.png"
+  },
+  "extras/skins/cultist.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/cultist.png"
+  },
+  "extras/skins/custom-skinmc.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/custom-skinmc%20(10).png"
+  },
+  "extras/skins/e-boy-skin-.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/e-boy-skin-.png"
+  },
+  "extras/skins/enderman.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/enderman.png"
+  },
+  "extras/skins/error-missing-te-x-ure.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/error-missing-te-x-ure.png"
+  },
+  "extras/skins/fundy-fixed-new-.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/fundy-fixed-new-.png"
+  },
+  "extras/skins/rainbow-cool-boy.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/rainbow-cool-boy.png"
+  },
+  "extras/skins/skin 4493b565dfdc0eaee250d13628e6267a.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/skin_4493b565dfdc0eaee250d13628e6267a.png"
+  },
+  "extras/skins/skin b91832bd44afff3b53e33f2fab7d0e47.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/skin_b91832bd44afff3b53e33f2fab7d0e47.png"
+  },
+  "extras/skins/skin d68af09c5550907ffd7fd2bf018cadd2.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/skin_d68af09c5550907ffd7fd2bf018cadd2.png"
+  },
+  "extras/skins/skin db9218ff08d7e17193c5822aa83ed4ea.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/skin_db9218ff08d7e17193c5822aa83ed4ea.png"
+  },
+  "extras/skins/tbrfrags-new.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/tbrfrags-new.png"
+  },
+  "extras/skins/tiktok-promo-skin.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/tiktok-promo-skin.png"
+  },
+  "extras/skins/windowsxp.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/windowsxp.png"
+  },
+  "extras/skins/zombie.png": {
+   "kind": "skin",
+   "source": "https://github.com/mrjo3000/--Eaglercraft-Clients---/blob/d27363471793223ef2ad43b79d3b05636887afee/Skins/zombie.png"
+  }
+ }
+}
