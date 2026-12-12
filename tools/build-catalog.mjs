@@ -56,17 +56,22 @@ async function main() {
     }
   }
   builds.sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }));
+  // the whole repository at this commit, for the launcher's GB counter
+  const sum = (xs) => xs.reduce((s, f) => s + (f.size || 0), 0);
+  const all = sum(files), inBuilds = sum(builds), inExtras = sum(extras);
+  const totals = { bytes: all, files: files.length, builds: inBuilds, extras: inExtras, other: all - inBuilds - inExtras };
   const out = {
     repo,
     ref,
     generated: new Date().toISOString(),
+    totals,
     eras: ERAS,
     builds,
     extras,
   };
   writeFileSync(join(ROOT, "launcher/data/catalog.json"), JSON.stringify(out));
   const total = builds.reduce((s, b) => s + b.size, 0);
-  console.log(`catalog: ${builds.length} builds (${(total / 2 ** 30).toFixed(2)} GiB), ${extras.length} extras, ${builds.filter((b) => !b.known).length} without hand-written details; ${repo}@${ref.slice(0, 7)}`);
+  console.log(`catalog: repository ${(all / 2 ** 30).toFixed(2)} GiB in ${files.length} files; ${builds.length} builds (${(total / 2 ** 30).toFixed(2)} GiB), ${extras.length} extras, ${builds.filter((b) => !b.known).length} without hand-written details; ${repo}@${ref.slice(0, 7)}`);
 }
 
 main().catch((e) => {
