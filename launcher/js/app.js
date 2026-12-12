@@ -49,7 +49,7 @@
       if (view.rt && b.rt !== view.rt) return false;
       if (view.fav && !favs.has(b.id)) return false;
       if (words.length) {
-        const hay = `${b.title} ${b.file} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""}`.toLowerCase();
+        const hay = `${b.title} ${b.file} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""} ${(b.aka || []).join(" ")}`.toLowerCase();
         if (!words.every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -208,6 +208,7 @@
       ["File", b.file],
       ["Blob", b.sha.slice(0, 12)],
     ];
+    if (b.aka && b.aka.length) specs.push(["Also known as", b.aka.join(", ")]);
     if (b.shaders) specs.splice(2, 0, ["Shaders", "PBR, built in"]);
     $("#fSpecs").innerHTML = specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${A.esc(v)}</dd></div>`).join("");
     const warn = $("#fWarn");

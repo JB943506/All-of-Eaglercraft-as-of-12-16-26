@@ -37,6 +37,15 @@ Pages holds only the launcher: the builds are several GB, far over the 1 GB Page
 
 It follows the same rules as the rest of the repository. It takes only self-contained single-file builds (from files, zips and release assets). It skips anything already here (same git blob) or nearly identical (size within 0.1% and the same title or version). It keeps every file under GitHub's 100 MB limit, and it records where each file came from in `launcher/data/meta.json` and `launcher/data/extras.json`. It pushes to an `import/community-sources-N` branch in batches under 1 GB, then opens a pull request into `main` for review. Tick **dry run** first to see the list without committing anything. After the import is merged, `tools/import/imported.json` stops it from running again unless **force** is ticked.
 
+## Duplicate detector
+
+`.github/workflows/dedupe.yml` ("Remove duplicates") runs `tools/dedupe.mjs` whenever builds or extras change on `main`, for example when an import is merged. You can also run it from the Actions tab, with or without **dry run**.
+
+- **Removed automatically:** exact copies (the same bytes), and builds that are the same apart from whitespace and line endings. It keeps the copy that was here first, then the one with hand-written details, then the more descriptive name. The removed name stays searchable in the launcher as an "also known as".
+- **Reported, never removed:** look-alikes that share 95% or more of their content. These are usually rebrands, JS and WASM builds of the same client, or modded builds, so a person decides.
+
+Each run lists both in its summary. Removals are logged in `tools/dedupe/report.json`, and the launcher is redeployed after a removal.
+
 <!-- imports:start -->
 <!-- imports:end -->
 
