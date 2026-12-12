@@ -49,7 +49,7 @@
       if (view.rt && b.rt !== view.rt) return false;
       if (view.fav && !favs.has(b.id)) return false;
       if (words.length) {
-        const hay = `${b.title} ${b.file} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""}`.toLowerCase();
+        const hay = `${b.title} ${b.file} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""} ${(b.aka || []).join(" ")}`.toLowerCase();
         if (!words.every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -208,6 +208,7 @@
       ["File", b.file],
       ["Blob", b.sha.slice(0, 12)],
     ];
+    if (b.aka && b.aka.length) specs.push(["Also known as", b.aka.join(", ")]);
     if (b.shaders) specs.splice(2, 0, ["Shaders", "PBR, built in"]);
     $("#fSpecs").innerHTML = specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${A.esc(v)}</dd></div>`).join("");
     const warn = $("#fWarn");
@@ -419,11 +420,41 @@
     }
   }
 
+  /* ------------------------------------------------------------ GB counter */
+  // How much is in the repository: an odometer that counts up to the total, and a split
+  // of builds / extras / everything else.
+  function showMass(cat, buildBytes) {
+    const t = cat.totals || { bytes: buildBytes, builds: buildBytes, extras: 0, other: 0, files: cat.builds.length };
+    const GB = 1024 ** 3, gb = t.bytes / GB;
+    const exact = `${gb.toFixed(2)} GB in ${t.files.toLocaleString()} files`;
+    $("#massBar").textContent = `${gb.toFixed(2)} GB`;
+    $("#mass").title = `The repository holds ${exact}`;
+    const pct = (n) => (t.bytes ? (100 * n) / t.bytes : 0);
+    const [b, e, o] = $$("#massSplit i");
+    b.style.width = pct(t.builds) + "%";
+    e.style.width = pct(t.extras) + "%";
+    o.style.width = pct(t.other) + "%";
+    // a legend in the bar's colours, leaving out parts too small to show
+    $("#massNote").innerHTML = [["builds", t.builds, "var(--amber)"], ["extras", t.extras, "var(--cyan)"], ["other", t.other, "#8a7dff"]]
+      .filter(([, n]) => n / GB >= 0.01)
+      .map(([k, n, c]) => `<span><b style="background:${c}"></b>${k} ${(n / GB).toFixed(2)}</span>`).join(" · ");
+    $("#massPanel").title = exact;
+    const out = $("#tMass");
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { out.textContent = gb.toFixed(2); return; }
+    const t0 = performance.now(), dur = 1800;
+    const step = (now) => {
+      const k = Math.min(1, (now - t0) / dur), ease = 1 - Math.pow(1 - k, 4);
+      out.textContent = (gb * ease).toFixed(2);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
   /* ------------------------------------------------------------ boot */
   A.ready.then(async (cat) => {
     const total = cat.builds.reduce((s, b) => s + b.size, 0);
     $("#tBuilds").textContent = cat.builds.length;
-    $("#tSize").textContent = A.fmtBytes(total);
+    showMass(cat, total);
     $("#buildRef").textContent = `catalog @ ${cat.ref.slice(0, 7)}`;
     $("#repoLink").href = `https://github.com/${cat.repo}`;
     renderEras();

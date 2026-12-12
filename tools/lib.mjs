@@ -1,3 +1,9 @@
+import { execFileSync } from "node:child_process";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
 /* Shared by tools/build-catalog.mjs and tools/import/import.mjs: details guessed from a file name. */
 export function guess(file) {
   const n = file.replace(/\.html?$/i, "").replace(/[_]+/g, " ");
@@ -74,4 +80,36 @@ export function inspectHtml(text) {
     }
   }
   return { ok: true, why: "", title };
+}
+
+/* ------------------------------------------------------------ repository files */
+export function gitOut(...args) {
+  return execFileSync("git", ["-C", ROOT, ...args], { encoding: "utf8", maxBuffer: 64 << 20 }).trim();
+}
+export function repoSlug() {
+  if (process.env.GITHUB_REPOSITORY) return process.env.GITHUB_REPOSITORY;
+  const url = gitOut("remote", "get-url", "origin");
+  const m = url.match(/github\.com[/:]([^/]+\/[^/.]+?)(?:\.git)?$/) || url.match(/\/git\/([^/]+\/[^/]+?)(?:\.git)?$/);
+  if (!m) throw new Error("can't tell the GitHub repository from origin " + url + "; set GITHUB_REPOSITORY");
+  return m[1];
+}
+
+// Every file at a commit: { path, sha, size }. From the GitHub trees API (in Actions, where the
+// checkout is blobless so sizes are not on disk) or from `git ls-tree` in a full clone.
+export async function listFiles(repo, ref, local) {
+  if (local) {
+    // mode type sha size\tpath
+    return gitOut("-c", "core.quotePath=false", "ls-tree", "-r", "-l", ref).split("\n").filter(Boolean).map((l) => {
+      const [info, path] = l.split("\t");
+      const [, type, sha, size] = info.split(/\s+/);
+      return { path, type, sha, size: +size };
+    }).filter((f) => f.type === "blob");
+  }
+  const res = await fetch(`https://api.github.com/repos/${repo}/git/trees/${ref}?recursive=1`, {
+    headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "aerospace-launcher-tools" },
+  });
+  if (!res.ok) throw new Error(`trees API: HTTP ${res.status} ${await res.text()}`);
+  const body = await res.json();
+  if (body.truncated) console.warn("warning: the tree listing was truncated by the API");
+  return body.tree.filter((f) => f.type === "blob").map((f) => ({ path: f.path, sha: f.sha, size: f.size }));
 }

@@ -1,0 +1,84 @@
+# Duplicate detector. Runs whenever builds or extras change on main (an import being merged,
+# a file uploaded), and from the Actions tab ("Remove duplicates" → Run workflow).
+#
+# tools/dedupe.mjs removes exact copies (same bytes) and copies that differ only in
+# whitespace or line endings, keeping one of each. It never removes look-alikes (rebrands,
+# JS/WASM pairs, modded builds). It lists them in the run summary and in
+# tools/dedupe/report.json for a person to judge. The change is committed to main and the
+# launcher is redeployed.
+name: Remove duplicates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.html"
+      - "*.htm"
+      - "extras/**"
+      - "tools/dedupe.mjs"
+      - ".github/workflows/dedupe.yml"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: report duplicates, remove nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: dedupe
+  cancel-in-progress: false
+
+jobs:
+  dedupe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      # Blobless and sparse: builds are fetched one at a time, and only the ones that could
+      # be copies of each other.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/*.html
+            !/*.htm
+            !/extras/
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Find and remove duplicates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          # list the files at the commit being checked out, not the one that triggered the run
+          export GITHUB_SHA="$(git rev-parse HEAD)"
+          node tools/dedupe.mjs
+
+      - name: Commit
+        if: ${{ !inputs.dry_run }}
+        id: commit
+        run: |
+          git add --sparse -- tools/dedupe/report.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          n=$(git diff --cached --name-only --diff-filter=D | wc -l)
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Remove $n duplicate file(s)" -m "Found by tools/dedupe.mjs; see tools/dedupe/report.json."
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # A push made with the workflow token doesn't start other workflows, so ask for the
+      # Pages deploy directly.
+      - name: Redeploy the launcher
+        if: ${{ steps.commit.outputs.pushed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main || echo "::warning::Couldn't start the Pages deploy; run it from the Actions tab."
