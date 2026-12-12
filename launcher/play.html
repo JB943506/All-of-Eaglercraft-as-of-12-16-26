@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Launching… · Aerospace Launcher</title>
+    <meta name="theme-color" content="#010207" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="css/aero.css" />
+  </head>
+  <body class="player">
+    <header class="pbar" id="pbar">
+      <a class="icon-btn" href="index.html#hangar" title="Back to the hangar" aria-label="Back to the hangar">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+      </a>
+      <img src="assets/mark.svg" alt="" width="24" height="24" />
+      <div class="ptitle">
+        <b id="pTitle">Launching…</b>
+        <small class="mono muted" id="pSub"></small>
+      </div>
+      <span class="pserver mono small" id="pServer" hidden></span>
+      <div class="pactions">
+        <button class="icon-btn" id="pReload" type="button" title="Relaunch" aria-label="Relaunch">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+        </button>
+        <button class="icon-btn" id="pFull" type="button" title="Fullscreen" aria-label="Fullscreen">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage" id="stage">
+      <iframe id="game" title="Game" allow="fullscreen; autoplay; gamepad; clipboard-read; clipboard-write; screen-wake-lock" allowfullscreen></iframe>
+
+      <section class="launch" id="launch" aria-live="polite">
+        <canvas id="sky" aria-hidden="true"></canvas>
+        <div class="launch-card">
+          <div class="gauge" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <circle class="g-track" cx="100" cy="100" r="84" />
+              <circle class="g-ticks" cx="100" cy="100" r="96" />
+              <circle class="g-fill" id="gFill" cx="100" cy="100" r="84" pathLength="100" />
+            </svg>
+            <div class="gauge-read">
+              <b class="mono" id="gPct">0%</b>
+              <small class="mono" id="gLabel">FUEL</small>
+            </div>
+          </div>
+          <div class="launch-info">
+            <p class="kicker mono" id="lKicker">Launch sequence</p>
+            <h1 id="lTitle">Preparing…</h1>
+            <p class="muted" id="lMsg"></p>
+            <ol class="stages mono small" id="stages">
+              <li data-s="fuel">Fuelling · download</li>
+              <li data-s="ign">Ignition · unpack</li>
+              <li data-s="lift">Liftoff</li>
+            </ol>
+            <dl class="readout mono small">
+              <div><dt>Payload</dt><dd id="rSize">—</dd></div>
+              <div><dt>Rate</dt><dd id="rRate">—</dd></div>
+              <div><dt>ETA</dt><dd id="rEta">—</dd></div>
+              <div><dt>Source</dt><dd id="rFrom">—</dd></div>
+            </dl>
+            <label class="check small"><input type="checkbox" id="autoStow" /> Stow this build for offline launches</label>
+            <p class="warn small" id="lWarn" hidden></p>
+            <div class="flight-actions" id="lActions" hidden>
+              <button class="btn btn-amber" id="lRetry" type="button">Try again</button>
+              <a class="btn btn-ghost" id="lRepo" href="#" target="_blank" rel="noopener">Open in the repository</a>
+              <a class="btn btn-ghost" href="index.html#hangar">Back to the hangar</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/noise.js"></script>
+    <script src="js/horizon-2d.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/play.js"></script>
+  </body>
+</html>
