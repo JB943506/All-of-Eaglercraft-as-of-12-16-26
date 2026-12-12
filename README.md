@@ -46,8 +46,8 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `Eaglercraft-1.12.2 WASM.html` | 1.12.2 | [Eaglercraft-1.12.2-WASM.html](https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2-WASM.html) |
-| `Eaglercraft-1.12.2.html` | 1.12.2 | [Eaglercraft-1.12.2.html](https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2.html) |
+| `Eaglercraft 1.12.2 WASM (version list).html` | 1.12.2 | [Eaglercraft-1.12.2-WASM.html](https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2-WASM.html) |
+| `Eaglercraft 1.12.2 (version list).html` | 1.12.2 | [Eaglercraft-1.12.2.html](https://github.com/sillysausage892/eaglercraft-version-list/blob/89db10bf4f7ad7f1871db20eb162848d6fe3e97d/Eaglercraft-1.12.2.html) |
 
 ### From [Eaglercraft-Archive/Eaglercraft-PBR-shaders](https://github.com/Eaglercraft-Archive/Eaglercraft-PBR-shaders)
 
@@ -60,14 +60,14 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `EaglercraftX 1.8 en US.html` | 1.8 | [EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 International.html` | 1.8 | [EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_International.html) |
+| `EaglerReborn beta 1.0 en US.html` | 1.8 | [EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglerReborn beta 1.0 International.html` | 1.8 | [EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/Eagler-Reborn-compiled-beta-1.0/blob/a59f165fac2d289fd16450d8ae2b40242f95abdf/EaglercraftX_1.8_Offline_International.html) |
 
 ### From [Eaglercraft-Archive/Eaglercraft-SP2-1.5-src](https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `stable-.html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/stable-download/Offline_Download_Version.html) |
+| `Eaglercraft 1.5.2 SP2 (Archive).html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/Eaglercraft-SP2-1.5-src/blob/c1b245329f1b16c7de8214781637a8cd117de2a1/stable-download/Offline_Download_Version.html) |
 
 ### From [Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled](https://github.com/Eaglercraft-Archive/Eaglerreborn-beta-1.2-compiled)
 
@@ -80,31 +80,31 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive).html` | 1.8 | [Stable-download/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/EaglerReborn-compiled-old/blob/f4970499026e6ab39b97a6cc8d4d0323a0f3e746/Stable-download/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglerReborn old en US.html` | 1.8 | [Stable-download/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/EaglerReborn-compiled-old/blob/f4970499026e6ab39b97a6cc8d4d0323a0f3e746/Stable-download/EaglercraftX_1.8_Offline_en_US.html) |
 
 ### From [Eaglercraft-Archive/Fuchsia-X-1.5.2-SRC](https://github.com/Eaglercraft-Archive/Fuchsia-X-1.5.2-SRC)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `stable- (Eaglercraft-Archive).html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/Fuchsia-X-1.5.2-SRC/blob/e17157852d20b2196de2970ea5ad9df66bf924bb/stable-download/Offline_Download_Version.html) |
+| `Fuchsia-X 1.5.2.html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/Fuchsia-X-1.5.2-SRC/blob/e17157852d20b2196de2970ea5ad9df66bf924bb/stable-download/Offline_Download_Version.html) |
 
 ### From [Eaglercraft-Archive/injected-eaglerforge](https://github.com/Eaglercraft-Archive/injected-eaglerforge)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `processed.html` | 1.8 | [processed.html](https://github.com/Eaglercraft-Archive/injected-eaglerforge/blob/1516a36afafea3011ede90bd42157fe4a9f94e42/processed.html) |
+| `EaglerForge Injected 1.8.html` | 1.8 | [processed.html](https://github.com/Eaglercraft-Archive/injected-eaglerforge/blob/1516a36afafea3011ede90bd42157fe4a9f94e42/processed.html) |
 
 ### From [Eaglercraft-Archive/Koneclient-1.8-web](https://github.com/Eaglercraft-Archive/Koneclient-1.8-web)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `Untitled document - Google Docs.html` |  | [offlineDownload.html](https://github.com/Eaglercraft-Archive/Koneclient-1.8-web/blob/1d44d043bb182619637a512722d672d885016c96/offlineDownload.html) |
+| `Kone Client 1.8.html` |  | [offlineDownload.html](https://github.com/Eaglercraft-Archive/Koneclient-1.8-web/blob/1d44d043bb182619637a512722d672d885016c96/offlineDownload.html) |
 
 ### From [Eaglercraft-Archive/OddFuture-1.5.2-SRC](https://github.com/Eaglercraft-Archive/OddFuture-1.5.2-SRC)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `eaglercraft local.html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/OddFuture-1.5.2-SRC/blob/2a5954e79436c1b175bf91b11facb3d74496063c/stable-download/Offline_Download_Version.html) |
+| `OddFuture Client 1.5.2.html` |  | [stable-download/Offline_Download_Version.html](https://github.com/Eaglercraft-Archive/OddFuture-1.5.2-SRC/blob/2a5954e79436c1b175bf91b11facb3d74496063c/stable-download/Offline_Download_Version.html) |
 
 ### From [Eaglercraft-Archive/Resent-3.8_Patch-0-offline](https://github.com/Eaglercraft-Archive/Resent-3.8_Patch-0-offline)
 
@@ -117,35 +117,35 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 2).html` | 1.8 | [releases/u53/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 3).html` | 1.8 | [releases/u50/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 4).html` | 1.8 | [releases/u48/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 5).html` | 1.8 | [releases/u43/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 6).html` | 1.8 | [releases/u39/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 7).html` | 1.8 | [releases/u38/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 en US (Eaglercraft-Archive 8).html` | 1.8 | [releases/u35/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_en_US.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 2).html` | 1.8 | [releases/u50/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 3).html` | 1.8 | [releases/u48/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 4).html` | 1.8 | [releases/u43/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 5).html` | 1.8 | [releases/u40/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u40/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 6).html` | 1.8 | [releases/u39/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 7).html` | 1.8 | [releases/u38/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive 8).html` | 1.8 | [releases/u35/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_International.html) |
-| `EaglercraftX 1.8 International (Eaglercraft-Archive).html` | 1.8 | [releases/u53/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u53 en US unminified.html` | 1.8 | [releases/u53/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u50 en US unminified.html` | 1.8 | [releases/u50/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u48 en US unminified.html` | 1.8 | [releases/u48/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u43 en US unminified.html` | 1.8 | [releases/u43/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u39 en US unminified.html` | 1.8 | [releases/u39/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u38 en US unminified.html` | 1.8 | [releases/u38/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u35 en US unminified.html` | 1.8 | [releases/u35/EaglercraftX_1.8_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_en_US.html) |
+| `EaglercraftX 1.8 u50 International unminified.html` | 1.8 | [releases/u50/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u50/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u48 International unminified.html` | 1.8 | [releases/u48/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u48/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u43 International unminified.html` | 1.8 | [releases/u43/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u43/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u40 International unminified.html` | 1.8 | [releases/u40/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u40/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u39 International unminified.html` | 1.8 | [releases/u39/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u39/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u38 International unminified.html` | 1.8 | [releases/u38/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u38/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u35 International unminified.html` | 1.8 | [releases/u35/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u35/EaglercraftX_1.8_Offline_International.html) |
+| `EaglercraftX 1.8 u53 International unminified.html` | 1.8 | [releases/u53/EaglercraftX_1.8_Offline_International.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds/releases/download/u53/EaglercraftX_1.8_Offline_International.html) |
 
 ### From [Eaglercraft-Archive/unminified-eaglercraft-builds-1.12](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds-1.12)
 
 | File | Base | Source |
 | --- | --- | --- |
-| `Eaglercraft 1.12 en US.html` | 1.12 | [releases/u2/Eaglercraft_1.12_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds-1.12/releases/download/u2/Eaglercraft_1.12_Offline_en_US.html) |
+| `Eaglercraft 1.12 u2 en US unminified.html` | 1.12 | [releases/u2/Eaglercraft_1.12_Offline_en_US.html](https://github.com/Eaglercraft-Archive/unminified-eaglercraft-builds-1.12/releases/download/u2/Eaglercraft_1.12_Offline_en_US.html) |
 
 ### From [eaglercraftx1-8/eaglercraftx1-8.github.io](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io)
 
 | File | Base | Source |
 | --- | --- | --- |
 | `Eaglercraft Infdev-20100630-1.html` | infdev | [eagler-files/infdev/Infdev-20100630-1.html](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/infdev/Infdev-20100630-1.html) |
-| `ef u48 v2.7.html` |  | [eagler-files/modded/1.8/ef_u48_v2.7_minify.html](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/modded/1.8/ef_u48_v2.7_minify.html) |
-| `PrecisionBeta.html` | 1.5.2 | [eagler-files/1.5.2/PrecisionBeta.html](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/1.5.2/PrecisionBeta.html) |
+| `EaglerForge u48 v2.7.html` |  | [eagler-files/modded/1.8/ef_u48_v2.7_minify.html](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/modded/1.8/ef_u48_v2.7_minify.html) |
+| `Precision Client Beta 1.5.2.html` | 1.5.2 | [eagler-files/1.5.2/PrecisionBeta.html](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/blob/5ab5aebccd4f8f83e8c864eeb07ba457e49b6c3c/eagler-files/1.5.2/PrecisionBeta.html) |
 
 ### From [nyasys/EaglerCraft-Website](https://github.com/nyasys/EaglerCraft-Website)
 
@@ -227,7 +227,7 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 | `Larp Client 1.12.2.html` | 1.12.2 | [GAMES/Larp Client 1.12.2.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Larp%20Client%201.12.2.html) |
 | `Larp Client 1.14.4.html` | 1.14.4 | [GAMES/Larp Client 1.14.4.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Larp%20Client%201.14.4.html) |
 | `Myven Client.html` | 1.8 | [GAMES/Myven Client.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Myven%20Client.html) |
-| `PiClient.html` |  | [GAMES/PiClient.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/PiClient.html) |
+| `Pi Client (nyasys).html` |  | [GAMES/PiClient.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/PiClient.html) |
 | `Pixel Client.html` | 1.12.2 | [GAMES/Pixel Client.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Pixel%20Client.html) |
 | `Precision Client.html` | 1.0.0 | [GAMES/Precision Client.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Precision%20Client.html) |
 | `Reflex Client.html` | 1.8 | [GAMES/Reflex Client.html](https://github.com/nyasys/EaglerCraft-Website/blob/ea5bc0bdf0964453e2f8eec3b2d73527fecf6032/GAMES/Reflex%20Client.html) |
@@ -242,16 +242,16 @@ Added by the one-time import workflow (`.github/workflows/import-sources.yml`) o
 
 | File | Base | Source |
 | --- | --- | --- |
-| `DragonXLite.html` |  | [clients/1.8/DragonXLite.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/DragonXLite.html) |
-| `eag1 11 2.html` | 1.11 | [clients/1.11/eag1_11_2.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.11/eag1_11_2.html) |
-| `eag1 9 4.html` | 1.9 | [clients/1.9/eag1_9_4.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.9/eag1_9_4.html) |
-| `Eagler-Reborn.html` |  | [clients/1.8/Eagler-Reborn.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/Eagler-Reborn.html) |
-| `eagler1.5.html` | 1.5.2 | [clients/1.5/eagler1.5.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/eagler1.5.html) |
-| `kerosene.html` |  | [clients/1.5/kerosene.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/kerosene.html) |
-| `nitclient.html` |  | [clients/1.5/nitclient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/nitclient.html) |
-| `oddfutureclient.html` |  | [clients/1.5/oddfutureclient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/oddfutureclient.html) |
-| `pi-client.html` |  | [clients/1.8/pi-client.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/pi-client.html) |
-| `PrecisionClient.html` | 1.5.2 | [clients/1.5/PrecisionClient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/PrecisionClient.html) |
+| `DragonX Lite.html` |  | [clients/1.8/DragonXLite.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/DragonXLite.html) |
+| `Eaglercraft 1.11.2 (x8rr).html` | 1.11 | [clients/1.11/eag1_11_2.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.11/eag1_11_2.html) |
+| `Eaglercraft 1.9.4 (x8rr).html` | 1.9 | [clients/1.9/eag1_9_4.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.9/eag1_9_4.html) |
+| `EaglerReborn (x8rr).html` |  | [clients/1.8/Eagler-Reborn.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/Eagler-Reborn.html) |
+| `Eaglercraft 1.5 (x8rr).html` | 1.5.2 | [clients/1.5/eagler1.5.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/eagler1.5.html) |
+| `Kerosene Client 1.5.2 (x8rr).html` |  | [clients/1.5/kerosene.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/kerosene.html) |
+| `Nit Client 1.5.2 (x8rr).html` |  | [clients/1.5/nitclient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/nitclient.html) |
+| `OddFuture Client 1.5.2 (x8rr).html` |  | [clients/1.5/oddfutureclient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/oddfutureclient.html) |
+| `Pi Client 1.8 (x8rr).html` |  | [clients/1.8/pi-client.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/pi-client.html) |
+| `Precision Client 1.5.2 (x8rr).html` | 1.5.2 | [clients/1.5/PrecisionClient.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.5/PrecisionClient.html) |
 | `Starlike Client (x8rr).html` |  | [clients/1.8/Starlike_Client.html](https://github.com/x8rr/Eaglercraft-Extras/blob/e167fcbd684a436c410a3dd4041730f55929424e/clients/1.8/Starlike_Client.html) |
 
 ### From [mrjo3000/--Eaglercraft-Clients---](https://github.com/mrjo3000/--Eaglercraft-Clients---)
