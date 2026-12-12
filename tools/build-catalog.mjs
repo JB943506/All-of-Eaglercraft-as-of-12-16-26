@@ -15,7 +15,7 @@
  * Details per build come from launcher/data/meta.json (hand-written, and filled in by the
  * import workflow). A build missing there gets details guessed from its file name.
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ERAS, eraOf, gitOut, guess, listFiles, repoSlug } from "./lib.mjs";
@@ -55,10 +55,19 @@ async function main() {
       extras.push({ kind, path: f.path, size: f.size });
     }
   }
+  // builds played from their makers' own sites (launcher/data/linked.json)
+  const linkedPath = join(ROOT, "launcher/data/linked.json");
+  if (existsSync(linkedPath)) {
+    for (const l of JSON.parse(readFileSync(linkedPath, "utf8")).builds || []) {
+      if (seen.has(l.id)) throw new Error(`linked build id ${l.id} is already used`);
+      seen.add(l.id);
+      builds.push({ ...l, linked: true, era: eraOf(l.base), known: true });
+    }
+  }
   builds.sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }));
   // the whole repository at this commit, for the launcher's GB counter
   const sum = (xs) => xs.reduce((s, f) => s + (f.size || 0), 0);
-  const all = sum(files), inBuilds = sum(builds), inExtras = sum(extras);
+  const all = sum(files), inBuilds = sum(builds.filter((b) => !b.linked)), inExtras = sum(extras);
   const totals = { bytes: all, files: files.length, builds: inBuilds, extras: inExtras, other: all - inBuilds - inExtras };
   const out = {
     repo,
@@ -70,7 +79,7 @@ async function main() {
     extras,
   };
   writeFileSync(join(ROOT, "launcher/data/catalog.json"), JSON.stringify(out));
-  const total = builds.reduce((s, b) => s + b.size, 0);
+  const total = builds.filter((b) => !b.linked).reduce((s, b) => s + b.size, 0);
   console.log(`catalog: repository ${(all / 2 ** 30).toFixed(2)} GiB in ${files.length} files; ${builds.length} builds (${(total / 2 ** 30).toFixed(2)} GiB), ${extras.length} extras, ${builds.filter((b) => !b.known).length} without hand-written details; ${repo}@${ref.slice(0, 7)}`);
 }
 

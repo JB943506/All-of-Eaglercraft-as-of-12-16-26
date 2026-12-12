@@ -24,7 +24,7 @@
    "kind": "client",
    "base": "26.3",
    "rt": "wasm",
-   "note": "The fork: rockets and five new worlds, on 26.3"
+   "note": "Rockets and five new worlds, on 26.3. By MilkdromedaStudios."
   },
   "Alpha 1.0.1 01 JS.html": {
    "title": "Beta 1.1_02 (filed as Alpha 1.0.1)",
@@ -311,11 +311,10 @@
    "rt": "wasm"
   },
   "Eaglercraft 26.3.html": {
-   "title": "Quasoria Client · Eaglercraft 26.3",
+   "title": "Eaglercraft 26.3",
    "kind": "release",
    "base": "26.3",
-   "rt": "wasm",
-   "note": "The original 26.3 the Aerospace fork came from"
+   "rt": "wasm"
   },
   "Eaglercraft Custom 1.12.2 Beta.html": {
    "title": "Eaglercraft Custom 1.12 beta",

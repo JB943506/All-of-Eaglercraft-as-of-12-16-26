@@ -1,4 +1,5 @@
-/* Tiny seeded RNG + value-noise fBm used by the cosmos background and the thumbnails. */
+/* Tiny seeded RNG + value-noise fBm used by the cosmos background and the thumbnails.
+ * From QuasoriaLauncher by QuasoriaClient (github.com/QuasoriaClient/QuasoriaLauncher), unchanged. */
 (() => {
   "use strict";
 

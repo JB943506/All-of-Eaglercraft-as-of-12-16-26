@@ -49,7 +49,7 @@
       if (view.rt && b.rt !== view.rt) return false;
       if (view.fav && !favs.has(b.id)) return false;
       if (words.length) {
-        const hay = `${b.title} ${b.file} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""} ${(b.aka || []).join(" ")}`.toLowerCase();
+        const hay = `${b.title} ${b.file || ""} ${b.by || ""} ${b.base} ${A.baseLabel(b.base)} ${b.kind} ${b.rt} ${b.note || ""} ${(b.aka || []).join(" ")}`.toLowerCase();
         if (!words.every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -107,11 +107,11 @@
         const tr = document.createElement("tr");
         tr.dataset.id = b.id;
         tr.innerHTML = `<td><canvas class="mini-patch" aria-hidden="true"></canvas></td>
-          <td><a href="#b/${b.id}" class="bname">${A.esc(b.title)}</a> ${favs.has(b.id) ? '<span class="star" title="Favourite">★</span>' : ""}<div class="small muted mono">${A.esc(b.file)}</div></td>
+          <td><a href="#b/${b.id}" class="bname">${A.esc(b.title)}</a> ${favs.has(b.id) ? '<span class="star" title="Favourite">★</span>' : ""}<div class="small muted mono">${b.linked ? "official site · " + A.esc(b.by) : A.esc(b.file)}</div></td>
           <td class="mono">${A.esc(A.baseLabel(b.base))}</td>
           <td>${A.KIND[b.kind] || b.kind} ${badge(b)}</td>
           <td class="num mono">${A.fmtBytes(b.size)}</td>
-          <td class="row-act"><a class="btn btn-amber btn-sm" href="play.html?id=${encodeURIComponent(b.id)}">Launch</a></td>`;
+          <td class="row-act"><a class="btn btn-amber btn-sm" ${A.launchAttrs(b)}>${b.linked ? "Play ↗" : "Launch"}</a></td>`;
         AeroPatch.lazy(tr.querySelector("canvas"), b, 40);
         tb.append(tr);
       }
@@ -129,7 +129,7 @@
           <p class="bmeta mono small">${A.esc(A.baseLabel(b.base))} · ${A.fmtBytes(b.size)}</p>
           <div class="badges">${badge(b)}</div>
           <div class="bcard-act">
-            <a class="btn btn-amber btn-sm" href="play.html?id=${encodeURIComponent(b.id)}">Launch</a>
+            <a class="btn btn-amber btn-sm" ${A.launchAttrs(b)}>${b.linked ? "Play ↗" : "Launch"}</a>
             <button type="button" class="icon-btn fav" data-fav="${b.id}" aria-pressed="${favs.has(b.id)}" aria-label="Favourite ${A.esc(b.title)}">${favs.has(b.id) ? "★" : "☆"}</button>
           </div>`;
         AeroPatch.lazy(el.querySelector("canvas"), b, 150);
@@ -205,8 +205,9 @@
       ["Base", A.baseLabel(b.base)],
       ["Runtime", b.rt === "wasm" ? "WebAssembly (WASM-GC)" : "JavaScript"],
       ["Payload", A.fmtBytes(b.size)],
-      ["File", b.file],
-      ["Blob", b.sha.slice(0, 12)],
+      ...(b.linked
+        ? [["Made by", b.by], ["Plays on", b.home.replace(/^https:\/\//, "")]]
+        : [["File", b.file], ["Blob", b.sha.slice(0, 12)]]),
     ];
     if (b.aka && b.aka.length) specs.push(["Also known as", b.aka.join(", ")]);
     if (b.shaders) specs.splice(2, 0, ["Shaders", "PBR, built in"]);
@@ -214,12 +215,19 @@
     const warn = $("#fWarn");
     warn.hidden = !(b.rt === "wasm" && !A.wasmReady());
     warn.textContent = "This WebAssembly build needs WASM-GC and JSPI: Chrome or Edge 137 or newer. Your browser may not run it; the JS builds of the same version will.";
-    $("#fLaunch").href = `play.html?id=${encodeURIComponent(b.id)}`;
+    const fl = $("#fLaunch");
+    fl.href = A.launchHref(b);
+    fl.textContent = b.linked ? "Play on the official site ↗" : "Launch";
+    if (b.linked) { fl.target = "_blank"; fl.rel = "noopener"; } else { fl.removeAttribute("target"); fl.removeAttribute("rel"); }
+    // stowing and downloading are for files kept here; a linked build is its maker's to serve
+    $("#fStow").hidden = $("#fDl").hidden = !!b.linked;
     const fav = A.favs().has(b.id);
     $("#fFav").setAttribute("aria-pressed", fav);
     $("#fFav").textContent = fav ? "★ Favourite" : "☆ Favourite";
     $("#fStow").textContent = stowed.has(b.id) ? "Unstow" : "Stow offline";
-    $("#fSource").innerHTML = b.source
+    $("#fSource").innerHTML = b.linked
+      ? `Made by <b>${A.esc(b.by)}</b> and played from their site. <a href="${A.esc(b.repo)}" target="_blank" rel="noopener">Source</a> · <a href="${A.esc(b.home)}" target="_blank" rel="noopener">Official page</a>.`
+      : b.source
       ? `Imported from <a href="${A.esc(b.source.split(" → ")[0])}" target="_blank" rel="noopener">${A.esc(b.source.replace(/^https:\/\/github\.com\//, "").split("/blob/")[0])}</a>. <a href="${A.repoUrl(b)}" target="_blank" rel="noopener">View in the repository</a>.`
       : `<a href="${A.repoUrl(b)}" target="_blank" rel="noopener">View in the repository</a>.`;
     const c = $("#fPatch");
@@ -398,7 +406,7 @@
 
   /* ------------------------------------------------------------ flight log */
   function row(b, extra = "") {
-    return `<li><canvas class="mini-patch" data-id="${b.id}" aria-hidden="true"></canvas><a href="#b/${b.id}">${A.esc(b.title)}</a><span class="small muted mono">${extra}</span><a class="btn btn-amber btn-xs" href="play.html?id=${encodeURIComponent(b.id)}">Launch</a></li>`;
+    return `<li><canvas class="mini-patch" data-id="${b.id}" aria-hidden="true"></canvas><a href="#b/${b.id}">${A.esc(b.title)}</a><span class="small muted mono">${extra}</span><a class="btn btn-amber btn-xs" ${A.launchAttrs(b)}>Launch</a></li>`;
   }
   function renderLog() {
     const log = A.log().filter((e) => A.byId.has(e.id));
@@ -416,7 +424,7 @@
     resume.hidden = !last;
     if (last) {
       resume.textContent = `Resume: ${last.title}`;
-      resume.href = `play.html?id=${encodeURIComponent(last.id)}`;
+      resume.href = A.launchHref(last);
     }
   }
 

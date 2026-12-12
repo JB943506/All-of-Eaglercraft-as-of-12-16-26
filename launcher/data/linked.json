@@ -1,0 +1,33 @@
+{
+ "_about": "Builds that are played from their makers' own sites instead of being stored in this repository: the launcher links to them and credits their authors. tools/build-catalog.mjs adds them to the catalog with linked: true.",
+ "builds": [
+  {
+   "id": "quasoria-client-chromium",
+   "title": "Quasoria Client 26.2 (Chromium base)",
+   "kind": "client",
+   "base": "26.2",
+   "rt": "wasm",
+   "size": 78209354,
+   "by": "QuasoriaClient",
+   "url": "https://quasoriaclient.github.io/Quasoria-Client/quasoria-chromium.html",
+   "home": "https://quasoriaclient.github.io/Quasoria-Client/",
+   "repo": "https://github.com/QuasoriaClient/Quasoria-Client",
+   "note": "The real Quasoria Client, on its official site. Real Fabric .jar mods plus built-in Sodium, Mod Menu and Performance Mode. Heavier: needs a stronger device. Still in development.",
+   "patch": "quasar"
+  },
+  {
+   "id": "quasoria-client-zeus",
+   "title": "Quasoria Client 26.2 (Zeus base)",
+   "kind": "client",
+   "base": "26.2",
+   "rt": "wasm",
+   "size": 65455837,
+   "by": "QuasoriaClient",
+   "url": "https://quasoriaclient.github.io/Quasoria-Client/quasoria-zeus.html",
+   "home": "https://quasoriaclient.github.io/Quasoria-Client/",
+   "repo": "https://github.com/QuasoriaClient/Quasoria-Client",
+   "note": "The real Quasoria Client, on its official site. Quasoria .lua and .zip mods, commands and a helper; lighter, with faster chunk loading. Pick this if the Chromium base crashes. Still in development.",
+   "patch": "quasar"
+  }
+ ]
+}
