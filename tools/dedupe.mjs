@@ -29,7 +29,7 @@ import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
-import { ROOT, guess, listFiles, repoSlug, gitOut } from "./lib.mjs";
+import { ROOT, guess, isBuildPath, listFiles, repoSlug, gitOut } from "./lib.mjs";
 
 const DRY = process.argv.includes("--dry-run") || /^(1|true)$/i.test(process.env.DRY_RUN || "");
 const local = process.argv.includes("--local") || !process.env.GITHUB_TOKEN;
@@ -44,7 +44,7 @@ const META = JSON.parse(readFileSync(metaPath, "utf8"));
 const EXTRAS = existsSync(extrasPath) ? JSON.parse(readFileSync(extrasPath, "utf8")) : null;
 const REPORT = existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, "utf8")) : { removed: [], lookalikes: [] };
 
-const isBuild = (p) => !p.includes("/") && /\.html?$/i.test(p);
+const isBuild = isBuildPath;
 const isExtra = (p) => p.startsWith("extras/") && !/(^|\/)(README[^/]*|\.[^/]*)$/i.test(p);
 const info = (p) => Object.assign(guess(p), META.builds[p] || {});
 
@@ -202,7 +202,7 @@ async function main() {
     if (gone) {
       if (isBuild(r.keptAs)) {
         const kept = (META.builds[r.keptAs] ||= { ...guess(r.keptAs) });
-        const aka = new Set([...(kept.aka || []), gone.title || p.replace(/\.html?$/i, "")]);
+        const aka = new Set([...(kept.aka || []), gone.title || p.replace(/^.*\//, "").replace(/\.html?$/i, "")]);
         aka.delete(kept.title);
         if (aka.size) kept.aka = [...aka];
       }

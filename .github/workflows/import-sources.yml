@@ -55,8 +55,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             /*
-            !/*.html
-            !/*.htm
+            !/builds/
           sparse-checkout-cone-mode: false
 
       - uses: actions/setup-node@v4

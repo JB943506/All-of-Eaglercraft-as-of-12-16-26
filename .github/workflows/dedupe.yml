@@ -12,8 +12,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "*.html"
-      - "*.htm"
+      - "builds/**"
       - "extras/**"
       - "tools/dedupe.mjs"
       - ".github/workflows/dedupe.yml"
@@ -45,8 +44,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             /*
-            !/*.html
-            !/*.htm
+            !/builds/
             !/extras/
           sparse-checkout-cone-mode: false
 

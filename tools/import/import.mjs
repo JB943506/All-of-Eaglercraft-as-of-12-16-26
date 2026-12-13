@@ -6,7 +6,7 @@
  * For every source in tools/import/sources.json it scans the file tree and the release
  * assets, and takes:
  *   - builds: single-file .html builds (1 MB to 99 MB) that need no other file, plus the
- *     ones inside .zip downloads. They go in the repository root, like the rest.
+ *     ones inside .zip downloads. They go in builds/, like the rest.
  *   - extras: resource packs (extras/packs), skins (extras/skins), worlds (extras/worlds)
  * and skips anything already here (same git blob), near copies (same size within 0.1% and
  * same title or base version) and web folders (an index.html that needs classes.js,
@@ -28,7 +28,7 @@ import { basename, dirname, extname, join } from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { fileURLToPath } from "node:url";
-import { guess, inspectHtml } from "../lib.mjs";
+import { BUILDS_DIR, guess, inspectHtml, isBuildPath } from "../lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const env = process.env;
@@ -103,7 +103,7 @@ async function loadTarget() {
     if (f.type !== "blob") continue;
     known.add(f.sha);
     names.add(f.path.toLowerCase());
-    if (!f.path.includes("/") && /\.html?$/i.test(f.path)) {
+    if (isBuildPath(f.path)) {
       const m = Object.assign(guess(f.path), META.builds[f.path] || {});
       sizes.push({ size: f.size, title: norm(m.title), base: m.base });
     }
@@ -187,7 +187,7 @@ async function takeBuild(file, src, extra = {}) {
   const near = sizes.find((s) => Math.abs(s.size - size) / size < 0.001 && (s.title === norm(r.title) || s.title === norm(name) || (g.base !== "?" && s.base === g.base)));
   if (near) return skip(src, `near copy of a build already here (${near.title})`);
   if (totalBytes + size > MAX_TOTAL) return skip(src, "over the MAX_TOTAL_GB budget for this run");
-  const dest = freePath("", name, ".html", src.repo.split("/")[0]);
+  const dest = freePath(BUILDS_DIR, name, ".html", src.repo.split("/")[0]);
   known.add(sha);
   names.add(dest.toLowerCase());
   sizes.push({ size, title: norm(r.title || name), base: g.base });
