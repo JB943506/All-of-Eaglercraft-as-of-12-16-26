@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Builds launcher/data/catalog.json: every playable build in the repository root plus the
+ * Builds launcher/data/catalog.json: every playable build in builds/ plus the
  * extras (resource packs, skins, worlds), with the details the launcher shows.
  *
  * The site on GitHub Pages holds only the launcher (the builds are far over the 1 GB Pages
@@ -18,14 +18,15 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ERAS, eraOf, gitOut, guess, listFiles, repoSlug } from "./lib.mjs";
+import { ERAS, eraOf, gitOut, guess, isBuildPath, listFiles, repoSlug } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const META = JSON.parse(readFileSync(join(ROOT, "launcher/data/meta.json"), "utf8")).builds;
 const local = process.argv.includes("--local") || !process.env.GITHUB_TOKEN;
 
 
-const slug = (s) => s.toLowerCase().replace(/\.html?$/, "").replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
+// ids come from the file name alone, so favourites and stowed builds survive a move between folders
+const slug = (s) => s.replace(/^.*\//, "").toLowerCase().replace(/\.html?$/, "").replace(/[^a-z0-9.]+/g, "-").replace(/^-+|-+$/g, "");
 
 const EXTRA_KINDS = [
   ["packs", "pack"],
@@ -42,7 +43,7 @@ async function main() {
   const extras = [];
   const seen = new Set();
   for (const f of files) {
-    if (!f.path.includes("/") && /\.html?$/i.test(f.path)) {
+    if (isBuildPath(f.path)) {
       const m = Object.assign(guess(f.path), META[f.path] || {});
       let id = slug(f.path);
       while (seen.has(id)) id += "-x";

@@ -4,9 +4,13 @@ import { fileURLToPath } from "node:url";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
+/* Every build is a single .html file directly inside builds/. */
+export const BUILDS_DIR = "builds";
+export const isBuildPath = (p) => /^builds\/[^/]+\.html?$/i.test(p);
+
 /* Shared by tools/build-catalog.mjs and tools/import/import.mjs: details guessed from a file name. */
 export function guess(file) {
-  const n = file.replace(/\.html?$/i, "").replace(/[_]+/g, " ");
+  const n = file.replace(/^.*\//, "").replace(/\.html?$/i, "").replace(/[_]+/g, " ");
   const rt = /wasm/i.test(n) ? "wasm" : "js";
   let base = "?";
   let m;
