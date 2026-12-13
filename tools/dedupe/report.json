@@ -24,38 +24,38 @@
  ],
  "lookalikes": [
   {
-   "a": "Pi Client (nyasys).html",
-   "b": "Pi Client.html",
+   "a": "builds/Pi Client (nyasys).html",
+   "b": "builds/Pi Client.html",
    "similarity": 0.9987
   },
   {
-   "a": "Kerosene Client 1.5.2 (x8rr).html",
-   "b": "Kerosene Client.html",
+   "a": "builds/Kerosene Client 1.5.2 (x8rr).html",
+   "b": "builds/Kerosene Client.html",
    "similarity": 0.9983
   },
   {
-   "a": "v1.0.7 WASM 1.html",
-   "b": "v1.0.7 JS 1.html",
+   "a": "builds/v1.0.7 WASM 1.html",
+   "b": "builds/v1.0.7 JS 1.html",
    "similarity": 0.9978
   },
   {
-   "a": "flameclient 3.7.html",
-   "b": "Resent Client 5.0.html",
+   "a": "builds/flameclient 3.7.html",
+   "b": "builds/Resent Client 5.0.html",
    "similarity": 0.9953
   },
   {
-   "a": "DragonX Outspect.html",
-   "b": "demon.html",
+   "a": "builds/DragonX Outspect.html",
+   "b": "builds/demon.html",
    "similarity": 0.9916
   },
   {
-   "a": "Eaglercraft 1.12.2 WASM.html",
-   "b": "Eaglercraft Custom 1.12.2 Beta.html",
+   "a": "builds/Eaglercraft 1.12.2 WASM.html",
+   "b": "builds/Eaglercraft Custom 1.12.2 Beta.html",
    "similarity": 0.9855
   },
   {
-   "a": "Eaglercraft 26.2 u2.html",
-   "b": "WispCraft Eaglercraft 26.2 u2.html",
+   "a": "builds/Eaglercraft 26.2 u2.html",
+   "b": "builds/WispCraft Eaglercraft 26.2 u2.html",
    "similarity": 0.9804
   }
  ],
